@@ -13,7 +13,7 @@
 
 ## Quant / 金工 / CS / AI / 数据科学速查（2027 轮次）
 
-面向工科、数理与计算背景申请者整理的 23 个高频授课型项目（详细条款与官方链接见 [`graduate-case-notes.md`](graduate-case-notes.md)）：
+面向工科、数理与计算背景申请者整理的 25 个高频授课型项目（详细条款与官方链接见 [`graduate-case-notes.md`](graduate-case-notes.md)）：
 
 | 学校 | 项目 | 文书 / 核心材料 | 2027 轮次关键节点 |
 |---|---|---|---|
@@ -39,6 +39,8 @@
 | **CUHK** | MSc Systems Engineering & Eng. Mgmt (SEEM) | 不单设强制 PS，涵盖运筹优化/金工/数据分析 | 2027-03-16（滚动） |
 | **CUHK** | MSc Computer Science | 不单设强制 PS，偏好 CS/CE 及强编程工科 | 2027-01-31 |
 | **HKUST** | MSc Information Technology (MSIT) | 工科转 CS/软件友好，滚动评审 | 滚动早申优先 |
+| **HKU** | Master of Statistics (MStat) | 须具微积分/矩阵/统计/线性模型基础，全日制约 138 人 | Clearing 2027-04-30 |
+| **NUS** | MSc Mathematics (by Coursework) | 数学或强数学训练本科（40 学分）；须 SGD 30,000 资金证明 | Regular 2027-03-15 |
 
 ## HKU
 
