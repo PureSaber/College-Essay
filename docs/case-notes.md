@@ -1,14 +1,12 @@
 # 公开文书案例与拆解
 
-> 自动生成自 `data/catalog.json`。请勿直接编辑本文件。数据版本：`1.0.0`；最后更新：`2026-08-29`。
-
-本页只收录来源链接、元数据、中文转述与原创分析，不镜像未经授权的第三方完整文书。`quality_score` 是策展优先级，不是大学官方文书分数。
+> 自动生成自 `data/catalog.json`（版本 `1.0.0`，更新 `2026-08-29`）。收录标准见 [`methodology.md`](methodology.md)。
 
 ## 按学校导航
 
 ### HKU
 
-| 案例 | 类型 | 结果 | 证据 | 策展分 |
+| 案例 | 类型 | 结果 | 证据 | 参考度 |
 |---|---|---|---:|---:|
 | [`hku-architecture-full-tuition-2025`](#hku-architecture-full-tuition-2025) ⭐ | 录取案例 | admitted_with_scholarship | B+ | 94 |
 | [`hku-physics-math-full-tuition`](#hku-physics-math-full-tuition) ⭐ | 录取案例 | admitted_with_scholarship | B+ | 88 |
@@ -16,7 +14,7 @@
 
 ### HKUST
 
-| 案例 | 类型 | 结果 | 证据 | 策展分 |
+| 案例 | 类型 | 结果 | 证据 | 参考度 |
 |---|---|---|---:|---:|
 | [`hkust-russia-full-tuition-baas`](#hkust-russia-full-tuition-baas) ⭐ | 录取案例 | admitted_with_scholarship | B+ | 96 |
 | [`hkust-nigeria-full-ride-impact-statement`](#hkust-nigeria-full-ride-impact-statement) ⭐ | 录取案例 | admitted_with_scholarship | B+ | 94 |
@@ -24,7 +22,7 @@
 
 ### CUHK
 
-| 案例 | 类型 | 结果 | 证据 | 策展分 |
+| 案例 | 类型 | 结果 | 证据 | 参考度 |
 |---|---|---|---:|---:|
 | [`hkust-russia-full-tuition-baas`](#hkust-russia-full-tuition-baas) ⭐ | 录取案例 | admitted_with_scholarship | B+ | 96 |
 | [`cuhk-admitted-community-academic-ps`](#cuhk-admitted-community-academic-ps) | 社区经验 | self_reported_admitted | C | 78 |
@@ -33,7 +31,7 @@
 
 ### NUS
 
-| 案例 | 类型 | 结果 | 证据 | 策展分 |
+| 案例 | 类型 | 结果 | 证据 | 参考度 |
 |---|---|---|---:|---:|
 | [`nus-real-estate-direct-offer-2023`](#nus-real-estate-direct-offer-2023) ⭐ | 录取案例 | admitted_direct_offer | B+ | 97 |
 | [`nus-cs-goals-social-impact`](#nus-cs-goals-social-impact) ⭐ | 录取案例 | admitted | B+ | 91 |
@@ -45,7 +43,7 @@
 
 ### NTU
 
-| 案例 | 类型 | 结果 | 证据 | 策展分 |
+| 案例 | 类型 | 结果 | 证据 | 参考度 |
 |---|---|---|---:|---:|
 | [`ntu-biology-structural-biology-reapplication-2026`](#ntu-biology-structural-biology-reapplication-2026) ⭐ | 录取案例 | admitted | B+ | 90 |
 | [`sg-local-law-med-cambridge-ps-guide`](#sg-local-law-med-cambridge-ps-guide) | 社区经验 | self_reported_admitted_to_local_law_and_medical_schools_and_cambridge | C+ | 86 |
@@ -55,7 +53,7 @@
 
 ## 详细记录
 
-记录按主要学校和策展分排序；涉及多校的来源只展开一次，并在“涉及学校”中交叉标注。
+按主要学校和参考度排序；涉及多校的案例只展开一次，并在“涉及学校”中交叉标注。
 
 ## HKU 详细记录
 
@@ -68,10 +66,9 @@
 - **入学年份：** 2025
 - **结果：** admitted_with_scholarship
 - **奖学金：** Full-tuition scholarship
-- **证据等级 / 策展分：** B+ / 94
+- **证据等级 / 参考度：** B+ / 94
 - **文书形态：** personal_statement, portfolio_alignment
 - **原始来源：** [From the Caspian dream to Victorian Harbour realities: My Journey to HKU in Hong Kong](https://borderless.so/stories/from-the-caspian-dream-to-victorian-harbour-realities-my-journey-to-hku-in-hong-kong)（Borderless）
-- **版权处理：** link_and_original_analysis_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -83,7 +80,7 @@
 - 从个人体验迅速转入学术兴趣，保持港校偏学术的语气
 - 文书与作品集互相验证，形成跨材料的一致叙事
 
-**局限与风险**
+**注意点**
 
 - 来源没有公开完整文书
 - 录取结果不能证明文书单独决定结果
@@ -101,10 +98,9 @@
 - **入学年份：** 未公开
 - **结果：** admitted_with_scholarship
 - **奖学金：** Full-tuition scholarship
-- **证据等级 / 策展分：** B+ / 88
+- **证据等级 / 参考度：** B+ / 88
 - **文书形态：** personal_statement
 - **原始来源：** [My Journey from Pakistan to Hong Kong: A New Beginning](https://borderless.so/stories/my-journey-from-pakistan-to-hong-kong-a-new-beginning)（Borderless）
-- **版权处理：** link_and_original_analysis_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -116,7 +112,7 @@
 - 将非学术经历写成能力和价值观证据，而不是活动清单
 - 兼顾专业准备与社区贡献
 
-**局限与风险**
+**注意点**
 
 - 来源只概述主题，没有给出完整结构或逐段文本
 - 具体入学年份与专业名称在可访问段落中不够明确
@@ -136,10 +132,9 @@
 - **入学年份：** 未公开
 - **结果：** admitted_with_scholarship
 - **奖学金：** HKUST full tuition plus HKD 50,000 Beyond Academic Admissions Scholarship; CUHK admission without scholarship
-- **证据等级 / 策展分：** B+ / 96
+- **证据等级 / 参考度：** B+ / 96
 - **文书形态：** motivation_letter, scholarship_essay, activity_descriptions
 - **原始来源：** [From Russia to Hong Kong: My 2-Year Journey to Finding the Perfect University](https://borderless.so/stories/from-russia-to-hong-kong-my-2-year-journey-to-finding-the-perfect-university)（Borderless）
-- **版权处理：** link_and_original_analysis_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -152,7 +147,7 @@
 - 用可量化项目结果支撑领导力和社会影响
 - 有 HKUST 全额学费与 BAAS、CUHK 录取结果作为较强结果证据
 
-**局限与风险**
+**注意点**
 
 - 主文书全文未公开
 - 同一材料横跨 HKUST 与 CUHK，不能推断两校审阅偏好完全相同
@@ -170,10 +165,9 @@
 - **入学年份：** 2024
 - **结果：** admitted_with_scholarship
 - **奖学金：** Full scholarship covering tuition, accommodation and living expenses
-- **证据等级 / 策展分：** B+ / 94
+- **证据等级 / 参考度：** B+ / 94
 - **文书形态：** personal_statement, impact_statement
 - **原始来源：** [Second Chance: From Nigeria to Hong Kong with a full scholarship](https://borderless.so/stories/second-chance-from-nigeria-to-hong-kong-with-a-full-scholarship)（Borderless）
-- **版权处理：** link_and_original_analysis_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -185,7 +179,7 @@
 - 专业兴趣具体到疫苗、制药和研究，而非笼统的“热爱科学”
 - 高强度成果与明确动机相互补强
 
-**局限与风险**
+**注意点**
 
 - 属于 Second Chance 特定申请安排，文书组件可能不同于常规申请
 - 没有公开完整文本
@@ -203,10 +197,9 @@
 - **入学年份：** 未公开
 - **结果：** admitted
 - **奖学金：** Separate scholarship personal statement discussed; award details not stated in the accessible excerpt
-- **证据等级 / 策展分：** B / 90
+- **证据等级 / 参考度：** B / 90
 - **文书形态：** personal_statement, scholarship_personal_statement
 - **原始来源：** [From Almaty to HKUST: Sabina’s Journey to Studying Computer Science and Economics in Hong Kong](https://borderless.so/stories/from-almaty-to-hkust-sabina-s-journey-to-studying-computer-science-and-economics-in-hong-kong)（Borderless）
-- **版权处理：** link_and_original_analysis_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -218,7 +211,7 @@
 - 主申请与奖学金申请分层表达
 - 跨学科专业选择由经济学与计算机实践共同支撑
 
-**局限与风险**
+**注意点**
 
 - 来源未公开完整文书
 - 奖学金最终结果在可访问段落中不够明确
@@ -238,10 +231,9 @@
 - **入学年份：** 未公开
 - **结果：** self_reported_admitted
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** C / 78
+- **证据等级 / 参考度：** C / 78
 - **文书形态：** personal_statement, separate_short_essay
 - **原始来源：** [writing an essay for cuhk](https://www.reddit.com/r/cuhk/comments/1ocuhlb/writing_an_essay_for_cuhk/)（Reddit）
-- **版权处理：** paraphrase_and_link_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -253,7 +245,7 @@
 - 把“为何专业”“做过什么”“为何 CUHK”串联起来
 - 明确反对为了煽情而煽情
 
-**局限与风险**
+**注意点**
 
 - 匿名自述，录取结果无法独立核验
 - 讨论中还提到一个 300 字独立题目，可能只适用于特定轮次或项目
@@ -271,10 +263,9 @@
 - **入学年份：** 2023
 - **结果：** admitted_with_scholarship
 - **奖学金：** Full tuition plus an additional scholarship
-- **证据等级 / 策展分：** C+ / 70
+- **证据等级 / 参考度：** C+ / 70
 - **文书形态：** not_disclosed
 - **原始来源：** [My Journey to a Full Scholarship at Minerva University](https://borderless.so/stories/my-journey-to-a-full-scholarship-at-minerva-university)（Borderless）
-- **版权处理：** metadata_and_outcome_reference_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -285,7 +276,7 @@
 - 有明确且较强的录取与奖学金结果
 - 提示学校提名路径可能存在单独材料和筛选逻辑
 
-**局限与风险**
+**注意点**
 
 - 没有任何可用的 CUHK 文书细节
 - 不能据此评价具体写法
@@ -303,10 +294,9 @@
 - **入学年份：** 未公开
 - **结果：** not_independently_verified
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** D+ / 66
+- **证据等级 / 参考度：** D+ / 66
 - **文书形态：** personal_statement_video_walkthrough
 - **原始来源：** [My HKU & CUHK Personal Statement | Tips and Tricks](https://www.youtube.com/watch?v=-B70-8VdSZ0)（YouTube）
-- **版权处理：** link_only_until_outcome_and_permission_verified；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -317,7 +307,7 @@
 - 学校针对性强
 - 视频形式可能比静态模板更能解释修改思路
 
-**局限与风险**
+**注意点**
 
 - 录取结果和原文授权尚未核验
 - 视频内容可能随平台下架
@@ -337,10 +327,9 @@
 - **入学年份：** 2023
 - **结果：** admitted_direct_offer
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** B+ / 97
+- **证据等级 / 参考度：** B+ / 97
 - **文书形态：** mandatory_short_responses
 - **原始来源：** [My NUS essays that landed me my dream course](https://www.lemon8-app.com/@ioxol_miffy/7225566503213597185?region=sg)（Lemon8）
-- **版权处理：** link_and_original_analysis_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -353,7 +342,7 @@
 - 失败题写清初始状态、反馈来源、方法改变和结果
 - 结果为第一志愿直接录取
 
-**局限与风险**
+**注意点**
 
 - 作者关于文书作用的判断是个人推测
 - 2023 题目不应当作未来年度固定题目
@@ -371,10 +360,9 @@
 - **入学年份：** 未公开
 - **结果：** admitted
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** B+ / 91
+- **证据等级 / 参考度：** B+ / 91
 - **文书形态：** mandatory_short_responses
 - **原始来源：** [From Medical School in the UK to Singapore’s Number 1 University: How I ended up at NUS](https://borderless.so/stories/from-medical-school-in-the-uk-to-singapores-number-1-university-how-i-ended-up-at-nus)（Borderless）
-- **版权处理：** link_and_original_analysis_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -386,7 +374,7 @@
 - 短答风格直接，适合新加坡申请的有限字数
 - 经历从医学转向计算机，反思路径具有真实张力
 
-**局限与风险**
+**注意点**
 
 - 没有逐题公开完整回答
 - 申请年份不明确，题目数量可能已更新
@@ -404,10 +392,9 @@
 - **入学年份：** 未公开
 - **结果：** self_reported_admitted_to_local_law_and_medical_schools_and_cambridge
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** C+ / 86
+- **证据等级 / 参考度：** C+ / 86
 - **文书形态：** personal_statement, short_responses
 - **原始来源：** [if you're struggling with your uni personal statement rn... read this](https://www.reddit.com/r/SGExams/comments/1rljtd4/if_youre_struggling_with_your_uni_personal/)（Reddit）
-- **版权处理：** paraphrase_and_link_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -419,7 +406,7 @@
 - 强调深度优于活动数量
 - 适用于 NUS/NTU 竞争性专业短答
 
-**局限与风险**
+**注意点**
 
 - 匿名自述，录取结果无法独立核验
 - 属于跨校通用建议，不能替代学校当年题目要求
@@ -437,10 +424,9 @@
 - **入学年份：** 未公开
 - **结果：** admitted
 - **奖学金：** MOE Tuition Grant discussed; not an admissions scholarship
-- **证据等级 / 策展分：** B / 85
+- **证据等级 / 参考度：** B / 85
 - **文书形态：** mandatory_short_responses
 - **原始来源：** [From India to Singapore: An International student studying Engineering at the Top Singapore University](https://borderless.so/stories/from-india-to-singapore-an-international-student-studying-engineering-at-the-top-singapore-university)（Borderless）
-- **版权处理：** link_and_original_analysis_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -452,7 +438,7 @@
 - 通过 shadowing 形成专业选择，而非事后包装
 - 适合学习有限字数下的题目对齐
 
-**局限与风险**
+**注意点**
 
 - 作者认为短答权重低于成绩，这是个人观察而非官方结论
 - 没有公开完整答案
@@ -470,10 +456,9 @@
 - **入学年份：** 未公开
 - **结果：** admitted
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** B / 83
+- **证据等级 / 参考度：** B / 83
 - **文书形态：** mandatory_short_responses, nus_college_supplements
 - **原始来源：** [My Journey to the Number One Singapore University as an International Student from India](https://borderless.so/stories/my-journey-to-the-number-one-singapore-university-as-an-international-student-from-india)（Borderless）
-- **版权处理：** link_and_original_analysis_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -485,7 +470,7 @@
 - 强调课程研究和跨学科动机
 - 适合准备 NUSC 的申请者
 
-**局限与风险**
+**注意点**
 
 - 题目数量和字数为申请者回忆，需以当年申请门户为准
 - 没有公开完整回答
@@ -505,10 +490,9 @@
 - **入学年份：** 2026
 - **结果：** admitted
 - **奖学金：** Singapore Tuition Grant discussed; not an admissions scholarship
-- **证据等级 / 策展分：** B+ / 90
+- **证据等级 / 参考度：** B+ / 90
 - **文书形态：** activity_descriptions, application_narrative, research_experience
 - **原始来源：** [Reapplying to NTU after a year: My Experience Applying to Singapore from India](https://borderless.so/stories/reapplying-to-ntu-after-a-year-my-experience-applying-to-singapore-from-india)（Borderless）
-- **版权处理：** link_and_original_analysis_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -521,7 +505,7 @@
 - 重申请材料展示一整年的真实进展
 - 专业方向具体到结构生物学、药理和药物发现
 
-**局限与风险**
+**注意点**
 
 - 不是独立个人陈述全文案例
 - 作者对分数门槛的判断属于个人经验，不应作为保证
@@ -539,10 +523,9 @@
 - **入学年份：** 未公开
 - **结果：** self_reported_admitted_with_full_scholarship
 - **奖学金：** Full scholarship
-- **证据等级 / 策展分：** C+ / 79
+- **证据等级 / 参考度：** C+ / 79
 - **文书形态：** application_process_video
 - **原始来源：** [How I got into NTU Renaissance Engineering + Full Scholarship](https://www.youtube.com/watch?v=fRksPa-9RfU)（YouTube）
-- **版权处理：** link_only_until_transcript_and_permission_verified；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -553,7 +536,7 @@
 - 结果目标明确且竞争性高
 - 可能帮助理解文书、面试和奖学金材料如何配合
 
-**局限与风险**
+**注意点**
 
 - 缺少可核验的逐段文书内容
 - 视频元数据不足，不能把标题等同于官方认证
@@ -571,10 +554,9 @@
 - **入学年份：** 2023
 - **结果：** self_reported_offers_from_nus_ntu_smu
 - **奖学金：** SMU merit scholarship stated; no NTU/NUS scholarship stated
-- **证据等级 / 策展分：** C+ / 75
+- **证据等级 / 参考度：** C+ / 75
 - **文书形态：** course_interest_essay, interview_preparation
 - **原始来源：** [How I got my uni offers from the sg big 3 unis](https://www.lemon8-app.com/@mishjmm/7237817141561541122?region=sg)（Lemon8）
-- **版权处理：** link_and_original_analysis_only；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -585,7 +567,7 @@
 - 覆盖新加坡三校同轮申请
 - 提醒把课程兴趣、材料准备和面试答案保持一致
 
-**局限与风险**
+**注意点**
 
 - 文书文本与逐题分析不足
 - 录取结果为作者自述
@@ -603,10 +585,9 @@
 - **入学年份：** 未公开
 - **结果：** not_independently_verified
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** D+ / 68
+- **证据等级 / 参考度：** D+ / 68
 - **文书形态：** personal_statement_video_readthrough
 - **原始来源：** [NUS, NTU, SMU: Reading our Personal Statements!](https://www.youtube.com/watch?v=ViBWU041FEM)（YouTube）
-- **版权处理：** link_only_until_outcome_and_permission_verified；不在仓库收录第三方全文
 
 **案例摘要**
 
@@ -617,7 +598,7 @@
 - 可能提供接近原始文本的材料
 - 适合观察同一申请者如何适配不同新加坡大学
 
-**局限与风险**
+**注意点**
 
 - 录取结果、年份、题目版本和授权状态未核验
 - 不得将视频内容整篇转录进仓库

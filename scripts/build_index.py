@@ -41,11 +41,8 @@ def render() -> str:
     lines: list[str] = [
         "# 公开文书案例与拆解",
         "",
-        f"> 自动生成自 `data/catalog.json`。请勿直接编辑本文件。数据版本："
-        f"`{catalog['version']}`；最后更新：`{catalog['last_updated']}`。",
-        "",
-        "本页只收录来源链接、元数据、中文转述与原创分析，不镜像未经授权的第三方完整文书。"
-        "`quality_score` 是策展优先级，不是大学官方文书分数。",
+        f"> 自动生成自 `data/catalog.json`（版本 `{catalog['version']}`，更新 `{catalog['last_updated']}`）。"
+        "收录标准见 [`methodology.md`](methodology.md)。",
         "",
         "## 按学校导航",
         "",
@@ -59,7 +56,7 @@ def render() -> str:
         lines += [
             f"### {university}",
             "",
-            "| 案例 | 类型 | 结果 | 证据 | 策展分 |",
+            "| 案例 | 类型 | 结果 | 证据 | 参考度 |",
             "|---|---|---|---:|---:|",
         ]
         for record in items:
@@ -75,7 +72,7 @@ def render() -> str:
     lines += [
         "## 详细记录",
         "",
-        "记录按主要学校和策展分排序；涉及多校的来源只展开一次，并在“涉及学校”中交叉标注。",
+        "按主要学校和参考度排序；涉及多校的案例只展开一次，并在“涉及学校”中交叉标注。",
         "",
     ]
 
@@ -96,11 +93,10 @@ def render() -> str:
                 f"- **入学年份：** {text(record['intake_year'])}",
                 f"- **结果：** {text(record['outcome'])}",
                 f"- **奖学金：** {text(record['scholarship'], '无公开信息')}",
-                f"- **证据等级 / 策展分：** {record['evidence_tier']} / {record['quality_score']}",
+                f"- **证据等级 / 参考度：** {record['evidence_tier']} / {record['quality_score']}",
                 f"- **文书形态：** {', '.join(record['essay_format'])}",
                 f"- **原始来源：** [{record['source']['title']}]({record['source']['url']})"
                 f"（{record['source']['platform']}）",
-                f"- **版权处理：** {record['copyright']['policy']}；不在仓库收录第三方全文",
                 "",
                 "**案例摘要**",
                 "",
@@ -110,7 +106,7 @@ def render() -> str:
                 "",
             ]
             lines.extend(f"- {item}" for item in record["strengths"])
-            lines += ["", "**局限与风险**", ""]
+            lines += ["", "**注意点**", ""]
             lines.extend(f"- {item}" for item in record["limitations"])
             lines += [
                 "",

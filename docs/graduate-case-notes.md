@@ -1,14 +1,24 @@
 # 港新研究生申请文书要求、案例与拆解
 
-> 自动生成自 `data/graduate-catalog.json`。请勿直接编辑本文件。数据版本：`1.1.0`；最后更新：`2026-09-02`。
+> 自动生成自 `data/graduate-catalog.json`（版本 `1.1.0`，更新 `2026-09-02`）。收录标准见 [`methodology.md`](methodology.md)。
 
-当前收录 **39 条研究生文书记录**，其中 **19 条重点记录**、**7 条公开录取案例**。`quality_score` 是策展优先级，不是大学官方文书分数。
+共收录 **39 条研究生记录**，包括 **7 条公开录取案例** 与 **14 条重点官方要求**。
 
-研穵生公开材料中，官方题目与格式要求远多于“完整文书 + 可核验录取结果”。因此本页将官方要求、录取案例和社区经验分开标注；不会因为来源自称“成功范文”就提高证据等级。
+## 公开录取案例
 
-## 重点记录
+| 学校 | 案例 | 路径 | 项目 | 结果 | 证据 | 参考度 |
+|---|---|---|---|---|---:|---:|
+| NTU | [`ntu-msba-admitted-sop-two-questions-2020`](#ntu-msba-admitted-sop-two-questions-2020) | 授课型硕士 | MSc in Business Analytics | admitted | B+ | 96 |
+| CUHK | [`cuhk-anthropology-hkpfs-project-fit-application`](#cuhk-anthropology-hkpfs-project-fit-application) | 博士 | PhD in Anthropology | admitted_with_hkpfs | B+ | 94 |
+| NTU | [`ntu-nanyang-mba-apec-scholar-essay-case`](#ntu-nanyang-mba-apec-scholar-essay-case) | MBA / 专业管理项目 | Nanyang MBA | admitted_with_full_scholarship | B+ | 93 |
+| HKU | [`hku-mfin-current-student-personal-statement-advice`](#hku-mfin-current-student-personal-statement-advice) | 授课型硕士 | Master of Finance | admitted_and_enrolled | B+ | 92 |
+| NTU | [`ntu-phd-full-scholarship-authentic-sop`](#ntu-phd-full-scholarship-authentic-sop) | 博士 | PhD programme | admitted_with_full_scholarship | B | 91 |
+| NUS | [`nus-international-business-law-heartfelt-sop`](#nus-international-business-law-heartfelt-sop) | 授课型硕士 | Master's in International Business Law | admitted_and_graduated | B | 87 |
+| NUS | [`nus-mcomp-cross-disciplinary-admit-2026`](#nus-mcomp-cross-disciplinary-admit-2026) | 授课型硕士 | Master of Computing | admitted | C+ | 84 |
 
-| 学校 | 记录 | 路径 | 类型 | 文书组件 | 证据 | 策展分 |
+## 重点官方要求与指南
+
+| 学校 | 记录 | 路径 | 类型 | 文书组件 | 证据 | 参考度 |
 |---|---|---|---|---|---:|---:|
 | CUHK | [`cuhk-chinese-phd-proposal-ps-writing-sample`](#cuhk-chinese-phd-proposal-ps-writing-sample) | 博士 | 官方要求 | research_proposal, personal_statement, academic_writing_sample, masters_thesis | A | 99 |
 | HKU | [`hku-rpg-proposal-or-research-interest`](#hku-rpg-proposal-or-research-interest) | 研究型硕博 | 官方要求 | research_proposal, statement_of_research_interest | A | 99 |
@@ -24,29 +34,12 @@
 | CUHK | [`cuhk-phd-proposal-ten-questions`](#cuhk-phd-proposal-ten-questions) | 博士 | 官方写作指导 | research_proposal | A- | 97 |
 | HKUST | [`hkust-iip-supervisor-sop-curriculum`](#hkust-iip-supervisor-sop-curriculum) | 研究型硕博 | 官方要求 | statement_of_purpose, proposed_curriculum, supervisor_endorsement | A | 97 |
 | NUS | [`nus-cs-phd-mandatory-sop`](#nus-cs-phd-mandatory-sop) | 博士 | 官方要求 | statement_of_purpose, cv | A | 97 |
-| NTU | [`ntu-msba-admitted-sop-two-questions-2020`](#ntu-msba-admitted-sop-two-questions-2020) | 授课型硕士 | 录取案例 | statement_of_purpose, recommendation_letters, interview | B+ | 96 |
-| CUHK | [`cuhk-anthropology-hkpfs-project-fit-application`](#cuhk-anthropology-hkpfs-project-fit-application) | 博士 | 录取案例 | application_statement, intended_research_project | B+ | 94 |
-| NTU | [`ntu-nanyang-mba-apec-scholar-essay-case`](#ntu-nanyang-mba-apec-scholar-essay-case) | MBA / 专业管理项目 | 录取案例 | application_essay, scholarship_essay | B+ | 93 |
-| HKU | [`hku-mfin-current-student-personal-statement-advice`](#hku-mfin-current-student-personal-statement-advice) | 授课型硕士 | 录取案例 | personal_statement | B+ | 92 |
-| NTU | [`ntu-phd-full-scholarship-authentic-sop`](#ntu-phd-full-scholarship-authentic-sop) | 博士 | 录取案例 | statement_of_purpose, brief_project_proposals, interview | B | 91 |
-
-## 可核验程度较高的录取案例
-
-| 学校 | 案例 | 项目 | 结果 | 证据 | 策展分 |
-|---|---|---|---|---:|---:|
-| NTU | [`ntu-msba-admitted-sop-two-questions-2020`](#ntu-msba-admitted-sop-two-questions-2020) | MSc in Business Analytics | admitted | B+ | 96 |
-| CUHK | [`cuhk-anthropology-hkpfs-project-fit-application`](#cuhk-anthropology-hkpfs-project-fit-application) | PhD in Anthropology | admitted_with_hkpfs | B+ | 94 |
-| NTU | [`ntu-nanyang-mba-apec-scholar-essay-case`](#ntu-nanyang-mba-apec-scholar-essay-case) | Nanyang MBA | admitted_with_full_scholarship | B+ | 93 |
-| HKU | [`hku-mfin-current-student-personal-statement-advice`](#hku-mfin-current-student-personal-statement-advice) | Master of Finance | admitted_and_enrolled | B+ | 92 |
-| NTU | [`ntu-phd-full-scholarship-authentic-sop`](#ntu-phd-full-scholarship-authentic-sop) | PhD programme | admitted_with_full_scholarship | B | 91 |
-| NUS | [`nus-international-business-law-heartfelt-sop`](#nus-international-business-law-heartfelt-sop) | Master's in International Business Law | admitted_and_graduated | B | 87 |
-| NUS | [`nus-mcomp-cross-disciplinary-admit-2026`](#nus-mcomp-cross-disciplinary-admit-2026) | Master of Computing | admitted | C+ | 84 |
 
 ## 按学校导航
 
 ### HKU
 
-| 记录 | 路径 | 类型 | 项目 | 状态 | 证据 | 策展分 |
+| 记录 | 路径 | 类型 | 项目 | 状态 | 证据 | 参考度 |
 |---|---|---|---|---|---:|---:|
 | [`hku-rpg-proposal-or-research-interest`](#hku-rpg-proposal-or-research-interest) ⭐ | 研究型硕博 | 官方要求 | MPhil / PhD | 当前页面 | A | 99 |
 | [`hku-arts-phd-mphil-proposal-specifications`](#hku-arts-phd-mphil-proposal-specifications) ⭐ | 研究型硕博 | 官方要求 | Faculty of Arts MPhil / PhD | 当前页面 | A | 98 |
@@ -56,7 +49,7 @@
 
 ### HKUST
 
-| 记录 | 路径 | 类型 | 项目 | 状态 | 证据 | 策展分 |
+| 记录 | 路径 | 类型 | 项目 | 状态 | 证据 | 参考度 |
 |---|---|---|---|---|---:|---:|
 | [`hkust-rpg-research-plan-and-experience`](#hkust-rpg-research-plan-and-experience) ⭐ | 研究型硕博 | 官方要求 | MPhil / PhD | 当前页面 | A | 99 |
 | [`hkust-business-phd-proposal-objectives`](#hkust-business-phd-proposal-objectives) ⭐ | 博士 | 官方要求 | Business PhD | 当前页面 | A | 98 |
@@ -67,7 +60,7 @@
 
 ### CUHK
 
-| 记录 | 路径 | 类型 | 项目 | 状态 | 证据 | 策展分 |
+| 记录 | 路径 | 类型 | 项目 | 状态 | 证据 | 参考度 |
 |---|---|---|---|---|---:|---:|
 | [`cuhk-chinese-phd-proposal-ps-writing-sample`](#cuhk-chinese-phd-proposal-ps-writing-sample) ⭐ | 博士 | 官方要求 | PhD in Chinese Language and Literature | 当前页面 | A | 99 |
 | [`cuhk-law-mphil-research-plan-personal-statement`](#cuhk-law-mphil-research-plan-personal-statement) ⭐ | 研究型硕士 / MPhil | 官方要求 | MPhil in Laws | 当前页面 | A | 98 |
@@ -81,7 +74,7 @@
 
 ### NUS
 
-| 记录 | 路径 | 类型 | 项目 | 状态 | 证据 | 策展分 |
+| 记录 | 路径 | 类型 | 项目 | 状态 | 证据 | 参考度 |
 |---|---|---|---|---|---:|---:|
 | [`nus-geography-phd-combined-sop-proposal`](#nus-geography-phd-combined-sop-proposal) ⭐ | 博士 | 官方要求 | PhD in Geography | 当前页面 | A | 99 |
 | [`nus-lkyspp-mpp-mpa-mia-phd-documents`](#nus-lkyspp-mpp-mpa-mia-phd-documents) ⭐ | 多项目 | 官方要求 | LKYSPP MPP / MPA / MIA / PhD | 当前页面 | A | 99 |
@@ -97,7 +90,7 @@
 
 ### NTU
 
-| 记录 | 路径 | 类型 | 项目 | 状态 | 证据 | 策展分 |
+| 记录 | 路径 | 类型 | 项目 | 状态 | 证据 | 参考度 |
 |---|---|---|---|---|---:|---:|
 | [`ntu-nbs-phd-proposal-objectives`](#ntu-nbs-phd-proposal-objectives) ⭐ | 博士 | 官方要求 | Nanyang Business School PhD | 当前页面 | A | 99 |
 | [`ntu-research-personal-statement-and-proposal`](#ntu-research-personal-statement-and-proposal) ⭐ | 研究型硕博 | 官方要求 | Research programmes | 当前页面 | A | 99 |
@@ -109,8 +102,6 @@
 | [`ntu-phd-full-scholarship-authentic-sop`](#ntu-phd-full-scholarship-authentic-sop) ⭐ | 博士 | 录取案例 | PhD programme | 历史材料 | B | 91 |
 
 ## 详细记录
-
-记录按主要学校和策展分排序。官方要求说明“该项目要求写什么”；录取案例只说明公开材料中可确认的写法与结果，不能证明文书单独导致录取。
 
 ## HKU 详细记录
 
@@ -124,10 +115,9 @@
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 99
+- **证据等级 / 参考度：** A / 99
 - **文书组件：** research_proposal, statement_of_research_interest
 - **原始来源：** [Supporting Documents](https://gradsch.hku.hk/prospective_students/application/supporting_documents)（HKU Graduate School）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -139,7 +129,7 @@ HKU 研究型研究生申请按学院或项目要求提交研究计划或研究�
 - 无论篇幅如何，都要同时回答研究问题、准备程度和 HKU 匹配度
 - 官方将背景、目标和方法列为研究计划的基本骨架
 
-**局限与风险**
+**注意点**
 
 - 页面提供的是全校层面的最低框架，具体篇幅和格式仍由学院决定
 - 该记录是官方要求，不是录取文书样本
@@ -158,10 +148,9 @@ HKU 研究型研究生申请按学院或项目要求提交研究计划或研究�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 98
+- **证据等级 / 参考度：** A / 98
 - **文书组件：** research_proposal
 - **原始来源：** [Faculties' Requirement Regarding Submission of Research Proposal and Statement of Research Interest from PhD/MPhil Applicants](https://gradsch.hku.hk/prospective_students/application/supporting_docum/requirements_of_the_faculty_and_programme)（HKU Graduate School）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -173,7 +162,7 @@ HKU 文学院 PhD 研究计划通常为双倍行距 4–5 页，需说明明确�
 - MPhil 允许研究设计仍是暂定的，但必须显示已开始阅读并能识别真正的问题
 - 参考书目是论证申请者已进入学术对话的重要证据
 
-**局限与风险**
+**注意点**
 
 - 这里只概括文学院规则，其他学院的页数和模板差异很大
 - 申请者仍需核对具体学系网页和当年表格
@@ -192,10 +181,9 @@ HKU 文学院 PhD 研究计划通常为双倍行距 4–5 页，需说明明确�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 93
+- **证据等级 / 参考度：** A / 93
 - **文书组件：** optional_personal_statement, cv
 - **原始来源：** [MSc Computer Science Programme FAQ](https://www.msc-cs.hku.hk/prj_faq)（HKU School of Computing and Data Science）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -207,7 +195,7 @@ HKU 计算机科学硕士当前 FAQ 明确要求提交 CV，但个人陈述是�
 - 可选文书应解决背景转换、异常成绩、项目匹配或职业路径等真实信息缺口
 - 不提交也不会自动构成材料缺失，申请重点仍在项目明确要求的文件
 
-**局限与风险**
+**注意点**
 
 - “可选”不代表任何申请者提交都会加分
 - FAQ 适用于该 MSc 项目，不能外推到 HKU 其他计算机或研究型项目
@@ -226,10 +214,9 @@ HKU 计算机科学硕士当前 FAQ 明确要求提交 CV，但个人陈述是�
 - **要求状态：** 特定申请轮次
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A- / 92
+- **证据等级 / 参考度：** A- / 92
 - **文书组件：** personal_statement, academic_writing_sample, scholarship_essay
 - **原始来源：** [2025-26 Full-time MAES](https://english.hku.hk/postgraduate/MAES/2025-26_Full-time)（HKU School of English）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -241,7 +228,7 @@ HKU 英语研究文学硕士在 2025–26 轮次要求个人陈述、学术写�
 - 奖学金文书应补充影响力或潜力，不应机械重复主申请
 - 跨专业申请者需要用课程、阅读、写作或项目证明持续兴趣
 
-**局限与风险**
+**注意点**
 
 - 页面对应 2025–26 轮次，后续轮次可能改变材料要求
 - 官方页面没有公开个人陈述的具体题目或优秀样本
@@ -260,10 +247,9 @@ HKU 英语研究文学硕士在 2025–26 轮次要求个人陈述、学术写�
 - **要求状态：** 案例记录
 - **结果：** admitted_and_enrolled
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** B+ / 92
+- **证据等级 / 参考度：** B+ / 92
 - **文书组件：** personal_statement
 - **原始来源：** [Qishan Gong shares her HKU Master of Finance experience](https://www.linkedin.com/posts/hkubs-masters_%E6%B8%AF%E5%A4%A7%E7%B6%93%E7%AE%A1%E5%AD%B8%E9%99%A2-hku-hkufbe-activity-7302538286206459905-cDv0)（HKU Business School — Masters）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -275,7 +261,7 @@ HKU 商学院官方账号采访了金融硕士 2025 届在读生 Qishan Gong。�
 - 项目匹配连接具体职业方向、课程用途和所处行业
 - 以行业趋势和相关判断证明申请者对目标领域已有主动了解
 
-**局限与风险**
+**注意点**
 
 - 来源没有公开实际提交的个人陈述全文、逐段结构或完整申请背景
 - 这是在读生的回顾性建议，不能视为统一评分标准或证明个人陈述单独决定录取
@@ -296,10 +282,9 @@ HKU 商学院官方账号采访了金融硕士 2025 届在读生 Qishan Gong。�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 99
+- **证据等级 / 参考度：** A / 99
 - **文书组件：** proposed_research_plan, past_research_experience
 - **原始来源：** [FAQ](https://fytgs.hkust.edu.hk/admissions/faq)（HKUST Fok Ying Tung Graduate School）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -311,7 +296,7 @@ HKUST 对 MPhil 与 PhD 申请者的通用要求是，在申请中概述拟开�
 - 拟议研究应与既有能力相接，同时明确需要在 HKUST 获得的新训练
 - 研究经历和研究计划要相互验证，避免出现完全断裂的方向跳转
 
-**局限与风险**
+**注意点**
 
 - 全校 FAQ 没有给出统一页数或统一模板
 - 不同学院可能要求更正式的 proposal、SOP 或导师确认
@@ -330,10 +315,9 @@ HKUST 对 MPhil 与 PhD 申请者的通用要求是，在申请中概述拟开�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 98
+- **证据等级 / 参考度：** A / 98
 - **文书组件：** research_proposal, statement_of_purpose
 - **原始来源：** [Admission Requirements](https://bmphd.hkust.edu.hk/admissions/admission-requirements)（HKUST Business School PhD Programs）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -345,7 +329,7 @@ HKUST 商学院 PhD 在线申请会要求申请者回答攻读博士的原因、
 - 显著经历应说明如何形成研究判断或方法能力
 - 目标应与博士训练和潜在研究方向一致，而不是只强调职位或薪资
 
-**局限与风险**
+**注意点**
 
 - 具体在线问题可能在申请系统内更新
 - 公开页面不能替代进入当年系统核对字数和字段
@@ -364,10 +348,9 @@ HKUST 商学院 PhD 在线申请会要求申请者回答攻读博士的原因、
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 97
+- **证据等级 / 参考度：** A / 97
 - **文书组件：** statement_of_purpose, proposed_curriculum, supervisor_endorsement
 - **原始来源：** [Admission](https://emia.hkust.edu.hk/iip-admission)（HKUST Division of Emerging Interdisciplinary Areas）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -379,7 +362,7 @@ HKUST 个性化跨学科研究项目要求申请者先联系并取得拟任导�
 - SOP 与课程方案应共同解释为什么现有单一学科项目不足以支持目标
 - 每位导师和每门拟修课程都应对应研究任务或能力缺口
 
-**局限与风险**
+**注意点**
 
 - 这是高度特殊的项目路径，不能直接套用于普通 HKUST MPhil/PhD
 - 模板内容和导师要求可能随轮次变化
@@ -398,10 +381,9 @@ HKUST 个性化跨学科研究项目要求申请者先联系并取得拟任导�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 96
+- **证据等级 / 参考度：** A / 96
 - **文书组件：** statement_of_purpose
 - **原始来源：** [MPP Admission](https://ppol.hkust.edu.hk/mpp-admission)（HKUST Division of Public Policy）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -413,7 +395,7 @@ HKUST MPP 明确希望 SOP 清楚说明申请者的政策兴趣、目标以及�
 - 用工作、研究或实习中的观察支撑动机，不要只写公共服务口号
 - 短期能力缺口、项目资源和长期职业目标应形成可行链条
 
-**局限与风险**
+**注意点**
 
 - 页面没有公开 SOP 字数或完整评分量表
 - 工作经验只是辅助信号，不能替代清晰的政策问题意识
@@ -432,10 +414,9 @@ HKUST MPP 明确希望 SOP 清楚说明申请者的政策兴趣、目标以及�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 95
+- **证据等级 / 参考度：** A / 95
 - **文书组件：** statement_of_purpose, research_plan
 - **原始来源：** [IIP FAQ](https://emia.hkust.edu.hk/iip-faq)（HKUST Division of Emerging Interdisciplinary Areas）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -447,7 +428,7 @@ HKUST IIP FAQ 指出，SOP 的关键任务之一是证明拟议课题具有真�
 - 解释为什么单一学院路径会遗漏关键环节，而不是仅说自己兴趣广泛
 - 用研究计划、导师组合和课程组合共同证明跨学科设计可执行
 
-**局限与风险**
+**注意点**
 
 - 该标准服务于 IIP 的特殊定位，不适用于所有跨专业申请
 - 仅证明主题横跨两个名词不足以证明真正的跨学科需求
@@ -466,10 +447,9 @@ HKUST IIP FAQ 指出，SOP 的关键任务之一是证明拟议课题具有真�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 92
+- **证据等级 / 参考度：** A / 92
 - **文书组件：** statement_of_purpose, recommendation_letters
 - **原始来源：** [Postgraduate Programmes](https://www.math.hkust.edu.hk/pg/?menu=2)（HKUST Department of Mathematics）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -481,7 +461,7 @@ HKUST 数学系研究生申请材料明确列出成绩单、SOP 和推荐信。�
 - 避免只列高分课程，应解释哪些问题真正改变了研究兴趣
 - 让 SOP 中的能力主张能被推荐人通过具体经历印证
 
-**局限与风险**
+**注意点**
 
 - 页面未给出统一 SOP 题目或字数
 - 不同数学项目和申请层级仍可能有额外要求
@@ -502,10 +482,9 @@ HKUST 数学系研究生申请材料明确列出成绩单、SOP 和推荐信。�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 99
+- **证据等级 / 参考度：** A / 99
 - **文书组件：** research_proposal, personal_statement, academic_writing_sample, masters_thesis
 - **原始来源：** [PhD in Chinese Language and Literature](https://www.gs.cuhk.edu.hk/programmes/arts/phd-chinese-language-and-literature)（CUHK Graduate School）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -517,7 +496,7 @@ CUHK 中国语言及文学博士要求研究计划正文严格不超过 8,000 �
 - 长篇计划仍需围绕清晰问题组织，不能把文献综述写成无中心的资料汇编
 - 个人陈述应补足学术路径和选择，不重复研究计划正文
 
-**局限与风险**
+**注意点**
 
 - 该要求专属于中国语言及文学博士，不能外推至 CUHK 其他人文学科
 - 字数、提交格式和截止日期应在具体申请轮次再次确认
@@ -536,10 +515,9 @@ CUHK 中国语言及文学博士要求研究计划正文严格不超过 8,000 �
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 98
+- **证据等级 / 参考度：** A / 98
 - **文书组件：** research_plan, personal_statement, cv
 - **原始来源：** [Master of Philosophy in Laws (MPhil)](https://www.law.cuhk.edu.hk/app/study-with-us/master-of-philosophy-in-laws-mphil/)（CUHK Faculty of Law）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -551,7 +529,7 @@ CUHK 法学 MPhil 要求不超过 3,000 词的研究计划，覆盖研究目标�
 - 法律研究中的“贡献”需要相对于现有判例、制度或学术争论具体定位
 - 职业经历只有在能产生研究问题、材料渠道或方法判断时才有价值
 
-**局限与风险**
+**注意点**
 
 - 该要求适用于 MPhil in Laws，而非所有授课型 LLM
 - 研究计划必须为申请者独立完成，不能把导师或代写者的设计冒充为本人工作
@@ -570,10 +548,9 @@ CUHK 法学 MPhil 要求不超过 3,000 词的研究计划，覆盖研究目标�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A- / 97
+- **证据等级 / 参考度：** A- / 97
 - **文书组件：** research_proposal
 - **原始来源：** [10 guiding questions towards a good PhD research proposal](https://www.linkedin.com/posts/cuhkjlm_10-guiding-questions-towards-a-good-phd-research-activity-7120299364194869248-0hsy)（CUHK School of Journalism and Communication）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -585,7 +562,7 @@ CUHK 官方院系渠道把博士研究计划拆成十类问题：研究要做什
 - 方法部分既写计划，也诚实说明已有经验与尚需训练之处
 - 项目匹配应落实到相关教师、研究群体和资源，而不是大学排名
 
-**局限与风险**
+**注意点**
 
 - 这是指导框架，不是所有 CUHK 学系统一使用的申请表
 - LinkedIn 帖子不会替代具体项目的字数、语言和格式要求
@@ -604,10 +581,9 @@ CUHK 官方院系渠道把博士研究计划拆成十类问题：研究要做什
 - **要求状态：** 案例记录
 - **结果：** admitted_with_hkpfs
 - **奖学金：** Hong Kong PhD Fellowship Scheme (HKPFS)
-- **证据等级 / 策展分：** B+ / 94
+- **证据等级 / 参考度：** B+ / 94
 - **文书组件：** application_statement, intended_research_project
 - **原始来源：** [Unlocking Opportunities: Upholding an Exceptional Learning Environment](https://www.gs.cuhk.edu.hk/pg-student-life/unlocking-opportunities-upholding-exceptional-learning-environment)（CUHK Graduate School）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -619,7 +595,7 @@ CUHK 研究院官方故事记录了意大利申请者 Gabriella Angelini 获录�
 - 把既往学术表现、语言准备、学科热情与拟开展的研究项目连接成连续研究路径
 - CUHK 官方学生故事同时核验了博士项目身份与 HKPFS 结果
 
-**局限与风险**
+**注意点**
 
 - 来源没有公开完整申请陈述、研究计划或具体申请轮次
 - 录取与 HKPFS 结果不能证明文书是唯一或决定性因素
@@ -638,10 +614,9 @@ CUHK 研究院官方故事记录了意大利申请者 Gabriella Angelini 获录�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 94
+- **证据等级 / 参考度：** A / 94
 - **文书组件：** personal_statement
 - **原始来源：** [MA in Psychology](https://www.gs.cuhk.edu.hk/programmes/social-science/ma-psychology)（CUHK Graduate School）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -653,7 +628,7 @@ CUHK 心理学文学硕士要求不超过 400 词的英文个人陈述，核心�
 - 职业发展应对应心理学知识、研究方法或应用场景
 - 跨专业申请者应主动说明已有准备和仍需补足的基础
 
-**局限与风险**
+**注意点**
 
 - 该项目面向非心理学本科背景，写作策略不能直接用于研究型心理学项目
 - 400 词篇幅不足以同时展开多个职业方向
@@ -672,10 +647,9 @@ CUHK 心理学文学硕士要求不超过 400 词的英文个人陈述，核心�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 94
+- **证据等级 / 参考度：** A / 94
 - **文书组件：** personal_statement
 - **原始来源：** [Important Notes to Applicants](https://www.soc.cuhk.edu.hk/postgraduate/ma-programme/admissions/requirements/important-notes-to-applicants/)（CUHK Department of Sociology）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -687,7 +661,7 @@ CUHK 社会学文学硕士要求一篇 500 词英文个人陈述，说明申请�
 - 把过往观察转化为需要社会学理论或方法训练的具体缺口
 - 学习期待和职业目标应与项目能力相连，而不是只写学校声誉
 
-**局限与风险**
+**注意点**
 
 - 500 词上限要求高度取舍，无法容纳完整自传
 - 页面未公开评分标准或被录取范文
@@ -706,10 +680,9 @@ CUHK 社会学文学硕士要求一篇 500 词英文个人陈述，说明申请�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 93
+- **证据等级 / 参考度：** A / 93
 - **文书组件：** personal_statement
 - **原始来源：** [Application Documents](https://web.swk.cuhk.edu.hk/en-gb/admission/taught-postgraduate-programmes/programme-information/programme-information-mssc/application-documents)（CUHK Department of Social Work）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -721,7 +694,7 @@ CUHK 社会工作授课型研究生项目要求 400–500 词英文个人陈述�
 - 适配性要由倾听、边界、反思和协作等证据支撑
 - 说明项目训练如何改变未来实践，而不是把善意等同于专业胜任力
 
-**局限与风险**
+**注意点**
 
 - 不同社会工作学位和方向可能有额外要求
 - 不能使用可识别服务对象的敏感细节来增强故事性
@@ -740,10 +713,9 @@ CUHK 社会工作授课型研究生项目要求 400–500 词英文个人陈述�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 92
+- **证据等级 / 参考度：** A / 92
 - **文书组件：** personal_statement, research_proposal
 - **原始来源：** [M.Phil.-Ph.D. Programme](https://www.ees.cuhk.edu.hk/programme/postgraduate-programmes/postgraduate-programme/)（CUHK Earth and Environmental Sciences）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -755,7 +727,7 @@ CUHK 地球与环境科学博士申请者需提交个人陈述，清楚指出感
 - 研究领域要具体到可识别的过程、数据或尺度
 - 野外、实验、编程或建模经历应被写成方法能力证据
 
-**局限与风险**
+**注意点**
 
 - 公开页面没有提供统一字数
 - 具体方向可能要求联系导师或补充技术材料
@@ -774,10 +746,9 @@ CUHK 地球与环境科学博士申请者需提交个人陈述，清楚指出感
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 91
+- **证据等级 / 参考度：** A / 91
 - **文书组件：** personal_statement
 - **原始来源：** [Master of Arts Programme in Cultural Management Admission Information](https://www2.crs.cuhk.edu.hk/macum/admission-information)（CUHK MA in Cultural Management）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -789,7 +760,7 @@ CUHK 文化管理文学硕士公开强调，申请者本人撰写的诚实、真
 - 具体说明所遇到的组织、受众、资源或政策问题
 - 让语言水平与本人其他材料保持一致，减少过度包装造成的不可信感
 
-**局限与风险**
+**注意点**
 
 - 页面没有给出明确字数或段落模板
 - “真诚”仍需要具体证据与清晰结构，不能替代专业准备
@@ -810,10 +781,9 @@ CUHK 文化管理文学硕士公开强调，申请者本人撰写的诚实、真
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 99
+- **证据等级 / 参考度：** A / 99
 - **文书组件：** statement_of_purpose, research_proposal
 - **原始来源：** [Application](https://fass.nus.edu.sg/geog/application/)（NUS Department of Geography）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -825,7 +795,7 @@ NUS 地理学博士将 SOP 明确拆成总计不超过 1,900 词的两部分：�
 - 研究计划需要聚焦问题、概念框架、方法以及已联系的相关教师
 - 两部分应共同回答准备度、可执行性和学系匹配
 
-**局限与风险**
+**注意点**
 
 - 这是地理学系特定结构，不能外推为 NUS 全校统一字数
 - 早期研究想法允许变化，但提交时仍需形成明确初始焦点
@@ -844,10 +814,9 @@ NUS 地理学博士将 SOP 明确拆成总计不超过 1,900 词的两部分：�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 99
+- **证据等级 / 参考度：** A / 99
 - **文书组件：** personal_statement, writing_sample, research_proposal, statement_of_intent, supervisor_preferences
 - **原始来源：** [Admission Guide & Checklist](https://lkyspp.nus.edu.sg/graduate-admissions/admission-guide/application-checklist)（NUS Lee Kuan Yew School of Public Policy）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -859,7 +828,7 @@ NUS 李光耀公共政策学院对不同项目设置不同文书：MPP/MPA 个�
 - MIA 还需说明如何贡献同学和项目，并用写作样本证明表达能力
 - PhD 需要把研究问题、意义、文献、方法、导师和长期学术目标分工表达
 
-**局限与风险**
+**注意点**
 
 - 同一学院内部文书体系差异显著，不能把 MPP 文书改名后用于 PhD
 - 申请轮次可能更新题目和字数，提交前应再次核对
@@ -878,10 +847,9 @@ NUS 李光耀公共政策学院对不同项目设置不同文书：MPP/MPA 个�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 99
+- **证据等级 / 参考度：** A / 99
 - **文书组件：** statement_of_purpose, cv, recommendation_letters
 - **原始来源：** [Graduate Admissions](https://nusgs.nus.edu.sg/admissions/)（NUS Graduate School）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -893,7 +861,7 @@ NUS 研究型博士与硕士的通用录取标准把 SOP、推荐信、CV 和相
 - CV、推荐信和 SOP 应对同一研究能力给出互补证据
 - 职业志向需要说明博士或研究硕士训练为何必要
 
-**局限与风险**
+**注意点**
 
 - 通用 Graduate School 页面不能替代学院和学系的专门题目
 - 授课型硕士材料要求差异很大，不能套用该研究型框架
@@ -912,10 +880,9 @@ NUS 研究型博士与硕士的通用录取标准把 SOP、推荐信、CV 和相
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 97
+- **证据等级 / 参考度：** A / 97
 - **文书组件：** statement_of_purpose, cv
 - **原始来源：** [PhD (by Research): Application Information](https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/)（NUS School of Computing）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -927,7 +894,7 @@ NUS 计算机科学博士强制提交 SOP 与 CV。SOP 应简洁说明申请原�
 - 研究兴趣应足够具体，但不必伪装成已经完成的博士课题
 - 职业计划应与研究训练一致，并说明 NUS 的教师或方向匹配
 
-**局限与风险**
+**注意点**
 
 - 页面没有规定统一 SOP 字数
 - 项目录取仍依赖完整材料，不能把 SOP 视为单独决定因素
@@ -946,10 +913,9 @@ NUS 计算机科学博士强制提交 SOP 与 CV。SOP 应简洁说明申请原�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 96
+- **证据等级 / 参考度：** A / 96
 - **文书组件：** statement_of_research_interest, academic_writing_sample
 - **原始来源：** [Admissions, Funding & Awards](https://fass.nus.edu.sg/philo/admissions-funding-awards/)（NUS Department of Philosophy）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -961,7 +927,7 @@ NUS 哲学系不用常规 SOP 和研究计划，而要求最多 500 词的研究
 - 选择一个范围紧凑、推理完整的样本优于宏大但浅显的主题
 - 文书应显示正式哲学训练或等价准备，而不是只有阅读爱好
 
-**局限与风险**
+**注意点**
 
 - 这是哲学系的替代材料体系，不适用于 NUS 其他学系
 - 写作样本页数和内容质量的重要性高于叙事包装
@@ -980,10 +946,9 @@ NUS 哲学系不用常规 SOP 和研究计划，而要求最多 500 词的研究
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 95
+- **证据等级 / 参考度：** A / 95
 - **文书组件：** personal_statement, academic_or_professional_writing_sample
 - **原始来源：** [Information on Application to Graduate Coursework Programmes](https://fass.nus.edu.sg/graduate/coursework-programmes/information-on-application-to-graduate-coursework-programmes/)（NUS Faculty of Arts and Social Sciences）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -995,7 +960,7 @@ NUS 历史学授课型研究生项目要求不超过 1,000 词的个人陈述，
 - 历史问题应连接既有阅读、材料或实践，而不是泛泛谈过去的重要性
 - 写作样本应与个人陈述中的能力主张相互印证
 
-**局限与风险**
+**注意点**
 
 - 要求只适用于相关历史项目
 - 个人陈述和写作样本都不能代替对原始材料和史学方法的实际理解
@@ -1014,10 +979,9 @@ NUS 历史学授课型研究生项目要求不超过 1,000 词的个人陈述，
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 95
+- **证据等级 / 参考度：** A / 95
 - **文书组件：** no_personal_statement_required, no_statement_of_purpose_required, optional_cv
 - **原始来源：** [Prospective Students — MSc in Statistics](https://www.stat.nus.edu.sg/education/graduate/msc-in-statistics/prospective-students/)（NUS Department of Statistics and Data Science）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1029,7 +993,7 @@ NUS 统计学授课型硕士当前明确不要求推荐人报告、个人陈述�
 - 把精力转向先修知识、成绩、工作经验和项目要求的证明文件
 - 可选 CV 也应只保留能帮助评审理解相关准备的信息
 
-**局限与风险**
+**注意点**
 
 - 该例外仅适用于 NUS MSc Statistics 当前申请
 - 后续轮次可能变化，申请时仍需回到官方页面确认
@@ -1048,10 +1012,9 @@ NUS 统计学授课型硕士当前明确不要求推荐人报告、个人陈述�
 - **要求状态：** 特定申请轮次
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 94
+- **证据等级 / 参考度：** A / 94
 - **文书组件：** statement_of_purpose, cv
 - **原始来源：** [Master of Science in Sustainable Healthcare](https://medicine.nus.edu.sg/cosm/education/msc/)（NUS Centre for Sustainable Medicine）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1063,7 +1026,7 @@ NUS 可持续医疗理学硕士在 2026–27 轮次要求不超过 300 词的 SO
 - 把医疗与可持续性的交叉点具体化到系统、政策、供应链或临床实践
 - 避免在 SOP 中重复 CV 的职位与奖项名称
 
-**局限与风险**
+**注意点**
 
 - 页面对应特定轮次，后续字数和要求可能变化
 - 短篇 SOP 无法补救与项目完全无关的背景，需要 CV 与课程准备共同支撑
@@ -1082,10 +1045,9 @@ NUS 可持续医疗理学硕士在 2026–27 轮次要求不超过 300 词的 SO
 - **要求状态：** 案例记录
 - **结果：** admitted_and_graduated
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** B / 87
+- **证据等级 / 参考度：** B / 87
 - **文书组件：** statement_of_purpose
 - **原始来源：** [In Conversation With: Namrata Pahwa, Advocate — Fashion and Entertainment Law](https://superlawyer.in/in-conversation-with-namrata-pahwa-advocate-practicing-fashion-and-entertainment-laws-and-also-featured-in-the-wipf-powerful-women-in-ip-2021)（SuperLawyer）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1097,7 +1059,7 @@ NUS 可持续医疗理学硕士在 2026–27 轮次要求不超过 300 词的 SO
 - 提醒申请者让真实选择理由和个人判断进入文书，而不是只使用通用模板
 - 将 SOP 放在整体审查中理解，没有把单篇文书与其他条件割裂
 
-**局限与风险**
+**注意点**
 
 - 来源未公开 SOP 题目、段落结构、文本节选、申请年份或完整背景
 - 申请者对 SOP 作用的判断属于个人归因，不能当作招生委员会证据
@@ -1116,10 +1078,9 @@ NUS 可持续医疗理学硕士在 2026–27 轮次要求不超过 300 词的 SO
 - **要求状态：** 案例记录
 - **结果：** admitted
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** C+ / 84
+- **证据等级 / 参考度：** C+ / 84
 - **文书组件：** statement_of_purpose, cv
 - **原始来源：** [新加坡留学的缘起：两年前的那份求职履历，改变了我的职涯轨迹](https://www.der-shine.com/post/ni-study-in-singapore)（留德青山）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1131,7 +1092,7 @@ NUS 可持续医疗理学硕士在 2026–27 轮次要求不超过 300 词的 SO
 - 先识别评审最可能担心的先修知识和课程承受力，再用经历回应
 - 项目匹配落到课程设置、培养目标与职业能力缺口
 
-**局限与风险**
+**注意点**
 
 - 来源由商业咨询机构发布，存在营销和选择性呈现偏差
 - 没有公开完整 SOP、成绩背景或独立录取核验，不能证明文书是录取关键
@@ -1150,10 +1111,9 @@ NUS 可持续医疗理学硕士在 2026–27 轮次要求不超过 300 词的 SO
 - **要求状态：** 历史材料
 - **结果：** self_reported_experience
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** C+ / 77
+- **证据等级 / 参考度：** C+ / 77
 - **文书组件：** statement_of_purpose, research_cv
 - **原始来源：** [Getting into NUS: Postgraduate Programmes](https://meetthealchemist.blogspot.com/2011/01/getting-into-nus-before-and-after.html)（The Alchemist's Diary）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1165,7 +1125,7 @@ NUS 可持续医疗理学硕士在 2026–27 轮次要求不超过 300 词的 SO
 - 研究型 CV 和 SOP 应减少重复并共同突出研究准备
 - 材料之间的一致性通常比单篇华丽表达更重要
 
-**局限与风险**
+**注意点**
 
 - 来源年代较早，当前流程和要求可能已明显变化
 - 结果与作者身份的独立核验有限，证据等级较低
@@ -1186,10 +1146,9 @@ NUS 可持续医疗理学硕士在 2026–27 轮次要求不超过 300 词的 SO
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 99
+- **证据等级 / 参考度：** A / 99
 - **文书组件：** research_proposal, statement_of_objectives, cv
 - **原始来源：** [Application Requirements](https://www.ntu.edu.sg/business/admissions/phd-programme/admission/application)（NTU Nanyang Business School）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1201,7 +1160,7 @@ NTU 商学院 PhD 要求约 2–3 页的研究想法说明，用于展示研究�
 - 写优势时提供证据，写弱点时说明已有补足计划
 - 若申请多个方向，应分别提交对应研究提案，而不是泛化一篇
 
-**局限与风险**
+**注意点**
 
 - 申请系统可能对字段和文件格式作进一步限制
 - 优势与弱点部分不适合使用空泛性格标签
@@ -1220,10 +1179,9 @@ NTU 商学院 PhD 要求约 2–3 页的研究想法说明，用于展示研究�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 99
+- **证据等级 / 参考度：** A / 99
 - **文书组件：** personal_statement, research_proposal, cv, publication_abstracts
 - **原始来源：** [Research Programmes Admission Guide](https://www.ntu.edu.sg/admissions/graduate/radmissionguide)（NTU Graduate Admissions）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1235,7 +1193,7 @@ NTU 研究型项目申请指南把个人陈述定义为说明学术历程、研�
 - CV 放事实，文书解释事实之间的因果关系和研究判断
 - 研究目标应能被既往技能、推荐信和拟议方法共同支撑
 
-**局限与风险**
+**注意点**
 
 - “where applicable”意味着并非每个项目都要求研究计划
 - 具体学院可能使用 SOP、statement of objectives 或其他名称
@@ -1254,10 +1212,9 @@ NTU 研究型项目申请指南把个人陈述定义为说明学术历程、研�
 - **要求状态：** 历史材料
 - **结果：** admitted
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** B+ / 96
+- **证据等级 / 参考度：** B+ / 96
 - **文书组件：** statement_of_purpose, recommendation_letters, interview
 - **原始来源：** [My Journey towards Business Analytics](https://blogs.ntu.edu.sg/nbsgradstudies/2020/09/07/my-journey-towards-business-analytics/)（NTU Nanyang Business School Graduate Studies Blog）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1269,7 +1226,7 @@ NTU 官方学生故事披露，一名 2020 级 MSBA 录取者的 SOP 需要回�
 - 为什么该项目应建立在已识别的能力缺口与职业目标之上
 - SOP 内容还能为面试中的兴趣与毕业目标问题提供一致答案
 
-**局限与风险**
+**注意点**
 
 - 案例对应 2020 申请轮次，当前题目可能不同
 - 来源没有公开完整 SOP，GRE、成绩与推荐信也共同影响结果
@@ -1288,10 +1245,9 @@ NTU 官方学生故事披露，一名 2020 级 MSBA 录取者的 SOP 需要回�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 96
+- **证据等级 / 参考度：** A / 96
 - **文书组件：** mba_essays, scholarship_essay, cv
 - **原始来源：** [Nanyang MBA Admissions](https://www.ntu.edu.sg/business/admissions/graduate-studies/nanyang-mba/admissions)（NTU Nanyang Business School）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1303,7 +1259,7 @@ NTU Nanyang MBA 将申请短文列为必答材料，要求在字数限制内清�
 - 短期目标、长期目标和读 MBA 的必要性应构成现实路径
 - 奖学金文书应强调额外贡献或影响，不复制主申请短文
 
-**局限与风险**
+**注意点**
 
 - 具体 essay questions 位于当年在线系统，可能按轮次变化
 - MBA 写作逻辑不同于研究型 SOP 或研究计划
@@ -1322,10 +1278,9 @@ NTU Nanyang MBA 将申请短文列为必答材料，要求在字数限制内清�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 96
+- **证据等级 / 参考度：** A / 96
 - **文书组件：** personal_statement, recommendation_letters
 - **原始来源：** [Admission & Programme Requirements](https://www.ntu.edu.sg/sss/graduate-education/MScP/admission)（NTU School of Social Sciences）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1337,7 +1292,7 @@ NTU 心理学理学硕士要求不超过 500 词的个人陈述，说明申请�
 - 第一与第二方向选择需要各有清晰理由并保持整体职业主线
 - 文书应能与课程经历、实践经验和推荐信相互印证
 
-**局限与风险**
+**注意点**
 
 - 项目的专业方向和推荐信要求可能继续调整
 - 个人陈述不能使用可识别患者或服务对象的隐私信息
@@ -1356,10 +1311,9 @@ NTU 心理学理学硕士要求不超过 500 词的个人陈述，说明申请�
 - **要求状态：** 当前页面
 - **结果：** 不适用 / 未公开
 - **奖学金：** 无公开信息
-- **证据等级 / 策展分：** A / 95
+- **证据等级 / 参考度：** A / 95
 - **文书组件：** statement_of_purpose, cv
 - **原始来源：** [Master of Science in Chinese Medicine](https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-chinese-medicine-(mscmed))（NTU School of Biological Sciences）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1371,7 +1325,7 @@ NTU 中医学理学硕士要求少于 500 词的 SOP，说明申请动机、职�
 - 职业目标应说明如何整合传统理论、现代医疗或研究能力
 - 文书主张需要能在中文面试中自然展开和核验
 
-**局限与风险**
+**注意点**
 
 - 适用资格范围和语言要求较特殊
 - 页面对应具体项目，不能外推至 NTU 其他生命科学硕士
@@ -1390,10 +1344,9 @@ NTU 中医学理学硕士要求少于 500 词的 SOP，说明申请动机、职�
 - **要求状态：** 历史材料
 - **结果：** admitted_with_full_scholarship
 - **奖学金：** APEC Scholarship covering the full cost of the one-year full-time Nanyang MBA
-- **证据等级 / 策展分：** B+ / 93
+- **证据等级 / 参考度：** B+ / 93
 - **文书组件：** application_essay, scholarship_essay
 - **原始来源：** [APEC Scholar a step closer to becoming a change-maker](https://blogs.ntu.edu.sg/nbsgradstudies/2020/10/14/apec-scholar-a-step-closer-to-becoming-a-change-maker/)（Nanyang Business School Graduate Studies Blog）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1405,7 +1358,7 @@ NTU 南洋商学院官方故事记录了菲律宾工程师 Eddie R. Diong-an Jr.
 - 申请短文不仅讲经历，还需要论证为何本人值得获得竞争性奖学金
 - 学校官方来源同时核验项目身份、全额奖学金强度和申请者本人建议
 
-**局限与风险**
+**注意点**
 
 - 来源没有公开当年题目、完整短文或逐段结构
 - MBA 录取和奖学金还受 GMAT、履历、面试及其他材料影响，不能只归因于文书
@@ -1424,10 +1377,9 @@ NTU 南洋商学院官方故事记录了菲律宾工程师 Eddie R. Diong-an Jr.
 - **要求状态：** 历史材料
 - **结果：** admitted_with_full_scholarship
 - **奖学金：** A*STAR Merit Award / full PhD scholarship
-- **证据等级 / 策展分：** B / 91
+- **证据等级 / 参考度：** B / 91
 - **文书组件：** statement_of_purpose, brief_project_proposals, interview
 - **原始来源：** [Just like that, I won!](https://khettige2010.medium.com/just-like-that-i-won-fd3f56efd49c)（Medium）
-- **版权处理：** link_and_original_analysis_only；不在仓库镜像第三方全文
 
 **摘要与拆解**
 
@@ -1439,7 +1391,7 @@ NTU 南洋商学院官方故事记录了菲律宾工程师 Eddie R. Diong-an Jr.
 - 每个项目提案需要说明背景、意义和总体目标
 - SOP、项目选择和技术面试准备应保持一致
 
-**局限与风险**
+**注意点**
 
 - 奖学金评审与 NTU candidature 是相关但分开的流程
 - 属于特定 A*STAR 路径且时间较早，不能替代当前 NTU 项目规则
