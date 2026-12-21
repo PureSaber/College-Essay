@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "last_updated": "2026-12-21",
   "scope": {
     "regions": [
@@ -2326,7 +2326,7 @@
       "application_route": "taught_postgraduate",
       "program": "MSc in Quantitative Finance",
       "cycle": "2027",
-      "requirement_status": "current",
+      "requirement_status": "cycle_specific",
       "outcome": null,
       "scholarship": null,
       "evidence_tier": "A",
@@ -2337,8 +2337,8 @@
         "academic_transcript"
       ],
       "source": {
-        "title": "MSc in Quantitative Finance by Coursework",
-        "url": "https://www.math.nus.edu.sg/pg/mqf/",
+        "title": "MSc in Quantitative Finance (Prospective Students)",
+        "url": "https://www.math.nus.edu.sg/pg/mqf/prospective-students/",
         "platform": "NUS Department of Mathematics",
         "source_type": "official_programme_page",
         "published_at": null
@@ -2348,7 +2348,7 @@
         "policy": "link_and_original_analysis_only",
         "license": "source retains copyright"
       },
-      "summary_zh": "NUS 量化金融硕士由数学系开设，全日制 1–2 年完成，可选修经济系及统计与数据科学系课程。项目偏重数理推导与量化方法，在准备材料时应突出概率论、随机过程、统计建模和代码落地能力。",
+      "summary_zh": "NUS 量化金融硕士由数学系开设（40 学分、10 门课，2027 届学费 SGD 58,860），仅 8 月一次入学，2027 常规轮截止 2027-01-31，入围者可能安排面试。要求 4 年制本科或荣誉学位，可选修经济系及统计与数据科学系课程，偏重数学方法与计算。",
       "strengths": [
         "数学系主导且允许跨选统计与数据科学系课程，适合偏数理与研究型 Quant 路线",
         "学制 1–2 年可灵活安排实习与求职节奏"
@@ -2972,6 +2972,314 @@
         "statistics",
         "coursework_master",
         "cuhk"
+      ]
+    },
+    {
+      "id": "nus-mcomp-general-track-2027",
+      "record_type": "official_requirement",
+      "universities": [
+        "NUS"
+      ],
+      "primary_university": "NUS",
+      "region": "Singapore",
+      "degree_level": "graduate",
+      "programme_type": "coursework_master",
+      "application_route": "taught_postgraduate",
+      "program": "Master of Computing (General Track)",
+      "cycle": "2027",
+      "requirement_status": "cycle_specific",
+      "outcome": null,
+      "scholarship": null,
+      "evidence_tier": "A",
+      "quality_score": 97,
+      "featured": true,
+      "document_types": [
+        "personal_statement",
+        "cv",
+        "referee_reports"
+      ],
+      "source": {
+        "title": "Master of Computing (General Track)",
+        "url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/",
+        "platform": "NUS School of Computing",
+        "source_type": "official_programme_page",
+        "published_at": null
+      },
+      "copyright": {
+        "full_text_in_repo": false,
+        "policy": "link_and_original_analysis_only",
+        "license": "source retains copyright"
+      },
+      "summary_zh": "NUS 计算机硕士通用方向（General Track）专门面向非计算机专业本科生设计，全日制 1.5–2 年（6 门核心计算课 + 4 门选修 + 1 个 Capstone 项目），2027 年 8 月入学申请截止 2027-01-31。",
+      "strengths": [
+        "非 CS 应届工科进入 NUS School of Computing 最稳妥的正规路径，没有 2 年 IT 行业经验的硬门槛",
+        "PS 适合清晰写明已有数学/工程背景、自学或项目中的编程积累，以及通过 6 门核心课补齐系统与算法训练的计划"
+      ],
+      "limitations": [
+        "学制较专修方向略长（1.5–2 年），竞争依然激烈"
+      ],
+      "tags": [
+        "computer_science",
+        "non_cs_conversion",
+        "coursework_master",
+        "personal_statement",
+        "nus"
+      ]
+    },
+    {
+      "id": "nus-msc-dfintech-admissions-2027",
+      "record_type": "official_requirement",
+      "universities": [
+        "NUS"
+      ],
+      "primary_university": "NUS",
+      "region": "Singapore",
+      "degree_level": "graduate",
+      "programme_type": "coursework_master",
+      "application_route": "taught_postgraduate",
+      "program": "MSc in Digital Financial Technology (DFinTech)",
+      "cycle": "2027",
+      "requirement_status": "cycle_specific",
+      "outcome": null,
+      "scholarship": null,
+      "evidence_tier": "A",
+      "quality_score": 95,
+      "featured": false,
+      "document_types": [
+        "personal_statement",
+        "cv",
+        "referee_reports"
+      ],
+      "source": {
+        "title": "MSc DFinTech: Application Information",
+        "url": "https://www.comp.nus.edu.sg/programmes/pg/mdft/application/",
+        "platform": "NUS School of Computing",
+        "source_type": "official_admissions_page",
+        "published_at": null
+      },
+      "copyright": {
+        "full_text_in_repo": false,
+        "policy": "link_and_original_analysis_only",
+        "license": "source retains copyright"
+      },
+      "summary_zh": "NUS 数字金融科技硕士由计算学院参与开设，2027 年 8 月入学截止 2027-01-31（2027/28 学费 S$76,409）。网申必交 Personal Statement、CV、成绩单、语言成绩、GRE/GMAT/GATE 之一、推荐人信息与至少覆盖一年学费的资金证明。",
+      "strengths": [
+        "兼顾计算/ML 技术栈与金融科技落地，早申可获提前录取考虑",
+        "Personal Statement 是必交件，适合把量化建模、金融数据处理和工程实现串成清晰主线"
+      ],
+      "limitations": [
+        "强制要求 GRE/GMAT/GATE 且需电子送分，学费在港新同类项目中偏高"
+      ],
+      "tags": [
+        "fintech",
+        "quant_finance",
+        "personal_statement",
+        "gre_gmat",
+        "coursework_master",
+        "nus"
+      ]
+    },
+    {
+      "id": "nus-msc-ise-admissions-2027",
+      "record_type": "official_requirement",
+      "universities": [
+        "NUS"
+      ],
+      "primary_university": "NUS",
+      "region": "Singapore",
+      "degree_level": "graduate",
+      "programme_type": "coursework_master",
+      "application_route": "taught_postgraduate",
+      "program": "MSc in Industrial and Systems Engineering (ISE)",
+      "cycle": "2027",
+      "requirement_status": "cycle_specific",
+      "outcome": null,
+      "scholarship": null,
+      "evidence_tier": "A",
+      "quality_score": 94,
+      "featured": false,
+      "document_types": [
+        "cv",
+        "academic_transcript"
+      ],
+      "source": {
+        "title": "Master of Science (Industrial and Systems Engineering)",
+        "url": "https://cde.nus.edu.sg/isem/graduate/coursework/masters-of-science-industrial-and-systems-engineering-programme/",
+        "platform": "NUS College of Design and Engineering",
+        "source_type": "official_admissions_page",
+        "published_at": null
+      },
+      "copyright": {
+        "full_text_in_repo": false,
+        "policy": "link_and_original_analysis_only",
+        "license": "source retains copyright"
+      },
+      "summary_zh": "NUS 工业与系统工程硕士（40 学分）2027 年 8 月入学申请期为 2026-10-01 至 2027-02-28，提供 Data Analytics（DA）与 Operations Research（OR）等专修方向（毕业 GPA >= 3.50 可在成绩单标注专修方向）。",
+      "strengths": [
+        "工业工程本科零障碍衔接，同时可通过 DA / OR 方向把课程重心放到运筹优化与数据分析",
+        "截止日期比计算学院晚一个月（2 月底），适合作为稳妥梯队配置"
+      ],
+      "limitations": [
+        "偏传统系统工程与运筹，若目标纯量化/算法岗位，选课需主动向 DA/OR 模块倾斜"
+      ],
+      "tags": [
+        "industrial_engineering",
+        "operations_research",
+        "data_analytics",
+        "coursework_master",
+        "nus"
+      ]
+    },
+    {
+      "id": "cuhk-msc-seem-admissions-2027",
+      "record_type": "official_exception",
+      "universities": [
+        "CUHK"
+      ],
+      "primary_university": "CUHK",
+      "region": "Hong Kong",
+      "degree_level": "graduate",
+      "programme_type": "coursework_master",
+      "application_route": "taught_postgraduate",
+      "program": "MSc in Systems Engineering and Engineering Management (SEEM)",
+      "cycle": "2027",
+      "requirement_status": "cycle_specific",
+      "outcome": null,
+      "scholarship": null,
+      "evidence_tier": "A",
+      "quality_score": 95,
+      "featured": false,
+      "document_types": [
+        "cv",
+        "academic_transcript"
+      ],
+      "source": {
+        "title": "MSc in Systems Engineering and Engineering Management",
+        "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-systems-engineering-and-engineering-management",
+        "platform": "CUHK Graduate School (Faculty of Engineering)",
+        "source_type": "official_admissions_page",
+        "published_at": null
+      },
+      "copyright": {
+        "full_text_in_repo": false,
+        "policy": "link_and_original_analysis_only",
+        "license": "source retains copyright"
+      },
+      "summary_zh": "CUHK 系统工程与工程管理硕士（SEEM）面向相关领域荣誉学士或同等学历申请者，涵盖运筹优化、金融工程与数据分析方向。2027/28 轮次截止 2027-03-16，滚动录满即止；项目页不单设强制 Personal Statement。",
+      "strengths": [
+        "工业工程背景高度对口，且课程与量化/运筹/数据分析结合紧密",
+        "无强制文书负担，申请重点放在成绩单量化课程与 CV 项目成果"
+      ],
+      "limitations": [
+        "滚动审理录满即止，不宜拖到 3 月中旬压线提交"
+      ],
+      "tags": [
+        "systems_engineering",
+        "operations_research",
+        "official_exception",
+        "coursework_master",
+        "cuhk"
+      ]
+    },
+    {
+      "id": "cuhk-msc-cs-admissions-2027",
+      "record_type": "official_exception",
+      "universities": [
+        "CUHK"
+      ],
+      "primary_university": "CUHK",
+      "region": "Hong Kong",
+      "degree_level": "graduate",
+      "programme_type": "coursework_master",
+      "application_route": "taught_postgraduate",
+      "program": "MSc in Computer Science",
+      "cycle": "2027",
+      "requirement_status": "cycle_specific",
+      "outcome": null,
+      "scholarship": null,
+      "evidence_tier": "A",
+      "quality_score": 94,
+      "featured": false,
+      "document_types": [
+        "cv",
+        "academic_transcript"
+      ],
+      "source": {
+        "title": "MSc in Computer Science",
+        "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science",
+        "platform": "CUHK Graduate School (Faculty of Engineering)",
+        "source_type": "official_admissions_page",
+        "published_at": null
+      },
+      "copyright": {
+        "full_text_in_repo": false,
+        "policy": "link_and_original_analysis_only",
+        "license": "source retains copyright"
+      },
+      "summary_zh": "CUHK 计算机科学硕士要求计算机科学、计算机工程或相关领域本科学位（2027/28 学费 HK$260,000），2027 入学截止 2027-01-31。项目材料清单不单设强制 Personal Statement。",
+      "strengths": [
+        "学费在港校 CS 硕士中较友好，且无强制长文书要求",
+        "非纯 CS 工科申请时，用简洁 CV 突出核心编程、算法与工程系统项目最直接"
+      ],
+      "limitations": [
+        "偏好 CS/CE 本科，相关工科需靠高密度编程与算法课程/项目补强竞争力"
+      ],
+      "tags": [
+        "computer_science",
+        "official_exception",
+        "coursework_master",
+        "cuhk"
+      ]
+    },
+    {
+      "id": "hkust-msc-it-admissions-2027",
+      "record_type": "official_requirement",
+      "universities": [
+        "HKUST"
+      ],
+      "primary_university": "HKUST",
+      "region": "Hong Kong",
+      "degree_level": "graduate",
+      "programme_type": "coursework_master",
+      "application_route": "taught_postgraduate",
+      "program": "MSc in Information Technology (MSIT)",
+      "cycle": "2027",
+      "requirement_status": "current",
+      "outcome": null,
+      "scholarship": null,
+      "evidence_tier": "A",
+      "quality_score": 93,
+      "featured": false,
+      "document_types": [
+        "personal_statement",
+        "cv",
+        "academic_transcript"
+      ],
+      "source": {
+        "title": "MSc in Information Technology",
+        "url": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-it",
+        "platform": "HKUST School of Engineering",
+        "source_type": "official_admissions_page",
+        "published_at": null
+      },
+      "copyright": {
+        "full_text_in_repo": false,
+        "policy": "link_and_original_analysis_only",
+        "license": "source retains copyright"
+      },
+      "summary_zh": "HKUST 信息技术硕士（MSIT）由工学院计算机系开设，是工科背景转向软件工程、系统开发与 AI 应用较友好的授课型项目。文书与 CV 重点展示代码工程能力、系统项目经验以及选课方向。",
+      "strengths": [
+        "相比 BDT 对非纯 CS 工科更友好，选课覆盖软件、网络、AI 与数据系统",
+        "文书直接围绕具体工程项目和想补齐的系统/算法模块来写即可"
+      ],
+      "limitations": [
+        "滚动评审且热门方向名额消耗快，建议尽早提交"
+      ],
+      "tags": [
+        "information_technology",
+        "computer_science",
+        "coursework_master",
+        "hkust"
       ]
     }
   ]

@@ -13,7 +13,7 @@
 
 ## Quant / 金工 / CS / AI / 数据科学速查（2027 轮次）
 
-面向工科、数理与计算背景申请者整理的 17 个高频授课型项目（详细条款与官方链接见 [`graduate-case-notes.md`](graduate-case-notes.md)）：
+面向工科、数理与计算背景申请者整理的 23 个高频授课型项目（详细条款与官方链接见 [`graduate-case-notes.md`](graduate-case-notes.md)）：
 
 | 学校 | 项目 | 文书 / 核心材料 | 2027 轮次关键节点 |
 |---|---|---|---|
@@ -21,7 +21,7 @@
 | **NTU** | MSc Artificial Intelligence (MSAI) | CV + 成绩单；TOEFL >= 100 / IELTS >= 6.5 | AY2027 官网滚动 |
 | **NTU** | MSc Data Science (MSDS) | CV + 网申门户申请理由；GRE/推荐信可选 | AY2027 官网滚动 |
 | **NUS** | MSc Financial Engineering (RMI) | SOP + CV + 推荐信，自动滚轮复审 | 8 月入学 2027-02-15 |
-| **NUS** | MSc Quantitative Finance (MQF) | 数学系主导，看重数理与统计建模背景 | 以数学系官网为准 |
+| **NUS** | MSc Quantitative Finance (MQF) | 数学系主导，看重数理与统计建模背景 | Regular 2027-01-31 |
 | **NUS** | MSc Data Science & ML (DSML) | **免推荐信与 GRE，PS 可选**；须 SGD 30,000 资金证明 | Regular 2027-01-31 |
 | **NUS** | MComp (CS / AI) | **必交 Personal Statement** + GRE/GMAT/GATE + 推荐信 | 2027-01-31 |
 | **HKUST** | MSc Financial Mathematics (MAFM) | 欢迎工程/数学/物理本科，滚动面试/笔试 | 滚动早申优先 |
@@ -33,6 +33,12 @@
 | **HKU** | MSc Artificial Intelligence | **CV、PS、推荐信、GRE/GMAT 均可选** | Clearing 2027-02-01 |
 | **CUHK** | MSc Financial Technology | 工程学院开设，偏好数学与 C/C++/Java/Python 背景 | R3 2026-12-31 / R4 2027-02-28 |
 | **CUHK** | MSc Data Science & Business Statistics | 统计与数据建模导向，滚动录满即止 | Priority 2026-12-31 / Final 2027-02-28 |
+| **NUS** | MComp (General Track) | **必交 Personal Statement** + CV + 推荐信，面向非 CS 理工科 | 2027-01-31 |
+| **NUS** | MSc Digital Financial Technology (DFinTech) | **必交 Personal Statement** + GRE/GMAT/GATE + 推荐信 + 资金证明 | 2027-01-31 |
+| **NUS** | MSc Industrial & Systems Engineering (ISE) | 工业工程直申，可选 Data Analytics / OR 专修方向 | 2027-02-28 |
+| **CUHK** | MSc Systems Engineering & Eng. Mgmt (SEEM) | 不单设强制 PS，涵盖运筹优化/金工/数据分析 | 2027-03-16（滚动） |
+| **CUHK** | MSc Computer Science | 不单设强制 PS，偏好 CS/CE 及强编程工科 | 2027-01-31 |
+| **HKUST** | MSc Information Technology (MSIT) | 工科转 CS/软件友好，滚动评审 | 滚动早申优先 |
 
 ## HKU
 
