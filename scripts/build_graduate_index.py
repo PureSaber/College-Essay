@@ -53,35 +53,57 @@ def render() -> str:
             by_school[school].append(record)
         by_primary[record["primary_university"]].append(record)
 
-    featured = sorted(
-        (record for record in records if record["featured"]),
-        key=lambda record: (-record["quality_score"], record["id"]),
-    )
     admitted = sorted(
         (record for record in records if record["record_type"] == "admitted_case"),
+        key=lambda record: (-record["quality_score"], record["id"]),
+    )
+    featured_official = sorted(
+        (
+            record
+            for record in records
+            if record["featured"] and record["record_type"] != "admitted_case"
+        ),
         key=lambda record: (-record["quality_score"], record["id"]),
     )
 
     lines: list[str] = [
         "# 港新研究生申请文书要求、案例与拆解",
         "",
-        f"> 自动生成自 `data/graduate-catalog.json`。请勿直接编辑本文件。"
-        f"数据版本：`{catalog['version']}`；最后更新：`{catalog['last_updated']}`。",
+        f"> 自动生成自 `data/graduate-catalog.json`（版本 `{catalog['version']}`，更新 `{catalog['last_updated']}`）。"
+        "收录标准见 [`methodology.md`](methodology.md)。",
         "",
-        f"当前收录 **{len(records)} 条研究生文书记录**，其中 "
-        f"**{len(featured)} 条重点记录**、**{len(admitted)} 条公开录取案例**。"
-        "`quality_score` 是策展优先级，不是大学官方文书分数。",
+        f"共收录 **{len(records)} 条研究生记录**，包括 **{len(admitted)} 条公开录取案例** 与 "
+        f"**{len(featured_official)} 条重点官方要求**。",
         "",
-        "研穵生公开材料中，官方题目与格式要求远多于“完整文书 + 可核验录取结果”。"
-        "因此本页将官方要求、录取案例和社区经验分开标注；不会因为来源自称“成功范文”就提高证据等级。",
+        "## 公开录取案例",
         "",
-        "## 重点记录",
+    ]
+
+    if admitted:
+        lines += [
+            "| 学校 | 案例 | 路径 | 项目 | 结果 | 证据 | 参考度 |",
+            "|---|---|---|---|---|---:|---:|",
+        ]
+        for record in admitted:
+            lines.append(
+                f"| {record['primary_university']} | "
+                f"[`{record['id']}`](#{record['id']}) | "
+                f"{PROGRAMME_LABELS[record['programme_type']]} | "
+                f"{shown(record['program'])} | {shown(record['outcome'])} | "
+                f"{record['evidence_tier']} | {record['quality_score']} |"
+            )
+    else:
+        lines.append("当前暂无研究生录取案例。")
+
+    lines += [
         "",
-        "| 学校 | 记录 | 路径 | 类型 | 文书组件 | 证据 | 策展分 |",
+        "## 重点官方要求与指南",
+        "",
+        "| 学校 | 记录 | 路径 | 类型 | 文书组件 | 证据 | 参考度 |",
         "|---|---|---|---|---|---:|---:|",
     ]
 
-    for record in featured:
+    for record in featured_official:
         lines.append(
             f"| {record['primary_university']} | "
             f"[`{record['id']}`](#{record['id']}) | "
@@ -90,26 +112,6 @@ def render() -> str:
             f"{', '.join(record['document_types'])} | "
             f"{record['evidence_tier']} | {record['quality_score']} |"
         )
-
-    lines += [
-        "",
-        "## 可核验程度较高的录取案例",
-        "",
-    ]
-    if admitted:
-        lines += [
-            "| 学校 | 案例 | 项目 | 结果 | 证据 | 策展分 |",
-            "|---|---|---|---|---:|---:|",
-        ]
-        for record in admitted:
-            lines.append(
-                f"| {record['primary_university']} | "
-                f"[`{record['id']}`](#{record['id']}) | "
-                f"{shown(record['program'])} | {shown(record['outcome'])} | "
-                f"{record['evidence_tier']} | {record['quality_score']} |"
-            )
-    else:
-        lines.append("当前没有满足收录标准的研究生录取案例。")
 
     lines += [
         "",
@@ -125,7 +127,7 @@ def render() -> str:
         lines += [
             f"### {school}",
             "",
-            "| 记录 | 路径 | 类型 | 项目 | 状态 | 证据 | 策展分 |",
+            "| 记录 | 路径 | 类型 | 项目 | 状态 | 证据 | 参考度 |",
             "|---|---|---|---|---|---:|---:|",
         ]
         for record in items:
@@ -142,9 +144,6 @@ def render() -> str:
 
     lines += [
         "## 详细记录",
-        "",
-        "记录按主要学校和策展分排序。官方要求说明“该项目要求写什么”；"
-        "录取案例只说明公开材料中可确认的写法与结果，不能证明文书单独导致录取。",
         "",
     ]
 
@@ -166,11 +165,10 @@ def render() -> str:
                 f"- **要求状态：** {STATUS_LABELS[record['requirement_status']]}",
                 f"- **结果：** {shown(record['outcome'], '不适用 / 未公开')}",
                 f"- **奖学金：** {shown(record['scholarship'], '无公开信息')}",
-                f"- **证据等级 / 策展分：** {record['evidence_tier']} / {record['quality_score']}",
+                f"- **证据等级 / 参考度：** {record['evidence_tier']} / {record['quality_score']}",
                 f"- **文书组件：** {', '.join(record['document_types'])}",
                 f"- **原始来源：** [{record['source']['title']}]({record['source']['url']})"
                 f"（{record['source']['platform']}）",
-                f"- **版权处理：** {record['copyright']['policy']}；不在仓库镜像第三方全文",
                 "",
                 "**摘要与拆解**",
                 "",
@@ -180,7 +178,7 @@ def render() -> str:
                 "",
             ]
             lines.extend(f"- {item}" for item in record["strengths"])
-            lines += ["", "**局限与风险**", ""]
+            lines += ["", "**注意点**", ""]
             lines.extend(f"- {item}" for item in record["limitations"])
             lines += [
                 "",
