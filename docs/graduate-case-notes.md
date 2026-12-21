@@ -1,8 +1,8 @@
 # 港新研究生申请文书要求、案例与拆解
 
-> 自动生成自 `data/graduate-catalog.json`（版本 `1.3.0`，更新 `2026-12-21`）。收录标准见 [`methodology.md`](methodology.md)。
+> 自动生成自 `data/graduate-catalog.json`（版本 `1.4.0`，更新 `2026-12-21`）。收录标准见 [`methodology.md`](methodology.md)。
 
-共收录 **62 条研究生记录**，包括 **7 条公开录取案例** 与 **21 条重点官方要求**。
+共收录 **64 条研究生记录**，包括 **7 条公开录取案例** 与 **21 条重点官方要求**。
 
 ## 公开录取案例
 
@@ -51,6 +51,7 @@
 | [`hku-rpg-proposal-or-research-interest`](#hku-rpg-proposal-or-research-interest) ⭐ | 研究型硕博 | 官方要求 | MPhil / PhD | 当前页面 | A | 99 |
 | [`hku-arts-phd-mphil-proposal-specifications`](#hku-arts-phd-mphil-proposal-specifications) ⭐ | 研究型硕博 | 官方要求 | Faculty of Arts MPhil / PhD | 当前页面 | A | 98 |
 | [`hku-mdasc-admissions-2027`](#hku-mdasc-admissions-2027) | 授课型硕士 | 官方要求 | Master of Data Science (MDASC) | 特定申请轮次 | A | 95 |
+| [`hku-mstat-admissions-2027`](#hku-mstat-admissions-2027) | 授课型硕士 | 官方要求 | Master of Statistics (MStat) | 特定申请轮次 | A | 95 |
 | [`hku-msc-ai-optional-ps-2027`](#hku-msc-ai-optional-ps-2027) | 授课型硕士 | 官方例外 / 可选或替代材料 | MSc in Artificial Intelligence | 特定申请轮次 | A | 94 |
 | [`hku-msc-ftda-admissions-2027`](#hku-msc-ftda-admissions-2027) | 授课型硕士 | 官方要求 | MSc in Financial Technology and Data Analytics (FTDA) | 特定申请轮次 | A | 94 |
 | [`hku-msc-cs-personal-statement-optional`](#hku-msc-cs-personal-statement-optional) | 授课型硕士 | 官方例外 / 可选或替代材料 | MSc in Computer Science | 当前页面 | A | 93 |
@@ -110,6 +111,7 @@
 | [`nus-msc-dfintech-admissions-2027`](#nus-msc-dfintech-admissions-2027) | 授课型硕士 | 官方要求 | MSc in Digital Financial Technology (DFinTech) | 特定申请轮次 | A | 95 |
 | [`nus-statistics-msc-no-ps-required`](#nus-statistics-msc-no-ps-required) | 授课型硕士 | 官方例外 / 可选或替代材料 | MSc in Statistics | 当前页面 | A | 95 |
 | [`nus-msc-ise-admissions-2027`](#nus-msc-ise-admissions-2027) | 授课型硕士 | 官方要求 | MSc in Industrial and Systems Engineering (ISE) | 特定申请轮次 | A | 94 |
+| [`nus-msc-mathematics-coursework-2027`](#nus-msc-mathematics-coursework-2027) | 授课型硕士 | 官方要求 | MSc in Mathematics (by Coursework) | 特定申请轮次 | A | 94 |
 | [`nus-sustainable-healthcare-300word-sop`](#nus-sustainable-healthcare-300word-sop) | 授课型硕士 | 官方要求 | MSc in Sustainable Healthcare | 特定申请轮次 | A | 94 |
 | [`nus-international-business-law-heartfelt-sop`](#nus-international-business-law-heartfelt-sop) | 授课型硕士 | 录取案例 | Master's in International Business Law | 案例记录 | B | 87 |
 | [`nus-mcomp-cross-disciplinary-admit-2026`](#nus-mcomp-cross-disciplinary-admit-2026) | 授课型硕士 | 录取案例 | Master of Computing | 案例记录 | C+ | 84 |
@@ -229,6 +231,37 @@ HKU 数据科学硕士要求申请者在大学或同等阶段修读过微积分�
 - 全日制名额有限（约 118 人），主轮结束后补录轮竞争更激烈
 
 **标签：** `data_science` `coursework_master` `hku`
+
+---
+
+### hku-mstat-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** Master of Statistics (MStat)
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 95
+- **文书组件：** cv, academic_transcript
+- **原始来源：** [Master of Statistics Admissions 2027-28](https://mstat.cds.hku.hk/admissions-2027-28/)（HKU School of Computing and Data Science）
+
+**摘要与拆解**
+
+HKU 统计学硕士（1 年全日制，2027 届非本地生学费 HK$265,000，全日制招约 138 人）要求具备矩阵与微积分、基础统计及线性模型知识。2027 轮次主轮截止 2026-12-01，补录轮（Clearing）截止 2027-04-30，课程涵盖统计推断、数据挖掘、空间数据分析与统计计算。
+
+**值得学习**
+
+- 工科本科通常已覆盖微积分、线代与概率统计，先修门槛清晰且友好
+- 课程偏统计推断与数据挖掘实战，适合作为 ML Quant 与数据方向的扎实补充
+
+**注意点**
+
+- 主轮已过，目前只剩 2027-04-30 截止的 Clearing 补录轮，名额较紧
+
+**标签：** `statistics` `data_science` `coursework_master` `hku`
 
 ---
 
@@ -1651,6 +1684,38 @@ NUS 工业与系统工程硕士（40 学分）2027 年 8 月入学申请期为 2
 - 偏传统系统工程与运筹，若目标纯量化/算法岗位，选课需主动向 DA/OR 模块倾斜
 
 **标签：** `industrial_engineering` `operations_research` `data_analytics` `coursework_master` `nus`
+
+---
+
+### nus-msc-mathematics-coursework-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Mathematics (by Coursework)
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 94
+- **文书组件：** academic_transcript, cv
+- **原始来源：** [MSc in Mathematics by Coursework - Prospective Students](https://www.math.nus.edu.sg/pg/msc-cwk/msc-cwk-prospective/)（NUS Department of Mathematics）
+
+**摘要与拆解**
+
+NUS 数学授课型硕士（Track 1 为 40 学分，面向数学或大学阶段有强数学训练的荣誉学位本科生）2027 年 8 月常规轮截止 2027-03-15。网申提交后不可修改，须上传成绩单、语言成绩（TOEFL iBT >= 85 / IELTS >= 6.0）及不少于 SGD 30,000 的资金证明。
+
+**值得学习**
+
+- 截止时间晚至 3 月中旬，且不强制提交推荐信或 GRE，材料流程简洁
+- 适合希望进一步夯实数理基础、或保留读博/研究型路径的工科申请者
+
+**注意点**
+
+- 偏理论与核心数学训练，面向工业界/Quant 就业的直接工程属性弱于 DSML 与 MQF
+- 申请阶段必须提交至少 SGD 30,000 的银行资金证明，且提交后不可更改材料
+
+**标签：** `mathematics` `applied_mathematics` `coursework_master` `nus`
 
 ---
 
