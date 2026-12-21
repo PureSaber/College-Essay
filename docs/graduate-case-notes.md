@@ -1,8 +1,8 @@
 # 港新研究生申请文书要求、案例与拆解
 
-> 自动生成自 `data/graduate-catalog.json`（版本 `1.1.0`，更新 `2026-09-02`）。收录标准见 [`methodology.md`](methodology.md)。
+> 自动生成自 `data/graduate-catalog.json`（版本 `1.2.0`，更新 `2026-12-21`）。收录标准见 [`methodology.md`](methodology.md)。
 
-共收录 **39 条研究生记录**，包括 **7 条公开录取案例** 与 **14 条重点官方要求**。
+共收录 **56 条研究生记录**，包括 **7 条公开录取案例** 与 **20 条重点官方要求**。
 
 ## 公开录取案例
 
@@ -33,7 +33,13 @@
 | HKUST | [`hkust-business-phd-proposal-objectives`](#hkust-business-phd-proposal-objectives) | 博士 | 官方要求 | research_proposal, statement_of_purpose | A | 98 |
 | CUHK | [`cuhk-phd-proposal-ten-questions`](#cuhk-phd-proposal-ten-questions) | 博士 | 官方写作指导 | research_proposal | A- | 97 |
 | HKUST | [`hkust-iip-supervisor-sop-curriculum`](#hkust-iip-supervisor-sop-curriculum) | 研究型硕博 | 官方要求 | statement_of_purpose, proposed_curriculum, supervisor_endorsement | A | 97 |
+| HKUST | [`hkust-mafm-admissions-2027`](#hkust-mafm-admissions-2027) | 授课型硕士 | 官方要求 | personal_statement, cv, academic_transcript | A | 97 |
+| HKUST | [`hkust-msc-ddm-admissions-2027`](#hkust-msc-ddm-admissions-2027) | 授课型硕士 | 官方要求 | personal_statement, cv, academic_transcript | A | 97 |
+| NTU | [`ntu-mfe-admissions-2027`](#ntu-mfe-admissions-2027) | 授课型硕士 | 官方要求 | cv, referee_reports, video_identification | A | 97 |
 | NUS | [`nus-cs-phd-mandatory-sop`](#nus-cs-phd-mandatory-sop) | 博士 | 官方要求 | statement_of_purpose, cv | A | 97 |
+| NUS | [`nus-mcomp-cs-mandatory-ps-2027`](#nus-mcomp-cs-mandatory-ps-2027) | 授课型硕士 | 官方要求 | personal_statement, cv, referee_reports | A | 97 |
+| NUS | [`nus-mfe-rmi-admissions-2027`](#nus-mfe-rmi-admissions-2027) | 授课型硕士 | 官方要求 | statement_of_purpose, cv, referee_reports | A | 97 |
+| NUS | [`nus-msc-dsml-no-mandatory-ps-2027`](#nus-msc-dsml-no-mandatory-ps-2027) | 授课型硕士 | 官方例外 / 可选或替代材料 | cv, optional_personal_statement | A | 97 |
 
 ## 按学校导航
 
@@ -43,6 +49,9 @@
 |---|---|---|---|---|---:|---:|
 | [`hku-rpg-proposal-or-research-interest`](#hku-rpg-proposal-or-research-interest) ⭐ | 研究型硕博 | 官方要求 | MPhil / PhD | 当前页面 | A | 99 |
 | [`hku-arts-phd-mphil-proposal-specifications`](#hku-arts-phd-mphil-proposal-specifications) ⭐ | 研究型硕博 | 官方要求 | Faculty of Arts MPhil / PhD | 当前页面 | A | 98 |
+| [`hku-mdasc-admissions-2027`](#hku-mdasc-admissions-2027) | 授课型硕士 | 官方要求 | Master of Data Science (MDASC) | 特定申请轮次 | A | 95 |
+| [`hku-msc-ai-optional-ps-2027`](#hku-msc-ai-optional-ps-2027) | 授课型硕士 | 官方例外 / 可选或替代材料 | MSc in Artificial Intelligence | 特定申请轮次 | A | 94 |
+| [`hku-msc-ftda-admissions-2027`](#hku-msc-ftda-admissions-2027) | 授课型硕士 | 官方要求 | MSc in Financial Technology and Data Analytics (FTDA) | 特定申请轮次 | A | 94 |
 | [`hku-msc-cs-personal-statement-optional`](#hku-msc-cs-personal-statement-optional) | 授课型硕士 | 官方例外 / 可选或替代材料 | MSc in Computer Science | 当前页面 | A | 93 |
 | [`hku-maes-personal-statement-writing-sample`](#hku-maes-personal-statement-writing-sample) | 授课型硕士 | 官方要求 | MA in English Studies | 特定申请轮次 | A- | 92 |
 | [`hku-mfin-current-student-personal-statement-advice`](#hku-mfin-current-student-personal-statement-advice) ⭐ | 授课型硕士 | 录取案例 | Master of Finance | 案例记录 | B+ | 92 |
@@ -54,8 +63,12 @@
 | [`hkust-rpg-research-plan-and-experience`](#hkust-rpg-research-plan-and-experience) ⭐ | 研究型硕博 | 官方要求 | MPhil / PhD | 当前页面 | A | 99 |
 | [`hkust-business-phd-proposal-objectives`](#hkust-business-phd-proposal-objectives) ⭐ | 博士 | 官方要求 | Business PhD | 当前页面 | A | 98 |
 | [`hkust-iip-supervisor-sop-curriculum`](#hkust-iip-supervisor-sop-curriculum) ⭐ | 研究型硕博 | 官方要求 | Individualized Interdisciplinary Program MPhil / PhD | 当前页面 | A | 97 |
+| [`hkust-mafm-admissions-2027`](#hkust-mafm-admissions-2027) ⭐ | 授课型硕士 | 官方要求 | MSc in Financial Mathematics (MAFM) | 当前页面 | A | 97 |
+| [`hkust-msc-ddm-admissions-2027`](#hkust-msc-ddm-admissions-2027) ⭐ | 授课型硕士 | 官方要求 | MSc in Data-Driven Modeling (DDM) | 特定申请轮次 | A | 97 |
 | [`hkust-mpp-sop-interests-goals-path`](#hkust-mpp-sop-interests-goals-path) | 授课型硕士 | 官方要求 | Master of Public Policy | 当前页面 | A | 96 |
 | [`hkust-iip-interdisciplinary-fit-test`](#hkust-iip-interdisciplinary-fit-test) | 研究型硕博 | 官方写作指导 | Individualized Interdisciplinary Program MPhil / PhD | 当前页面 | A | 95 |
+| [`hkust-msc-fintech-admissions-2027`](#hkust-msc-fintech-admissions-2027) | 授课型硕士 | 官方要求 | MSc in Financial Technology | 特定申请轮次 | A | 94 |
+| [`hkust-msc-bdt-admissions-2027`](#hkust-msc-bdt-admissions-2027) | 授课型硕士 | 官方要求 | MSc in Big Data Technology (BDT) | 特定申请轮次 | A | 93 |
 | [`hkust-math-sop-and-recommendations`](#hkust-math-sop-and-recommendations) | 研究型硕博 | 官方要求 | Mathematics postgraduate programmes | 当前页面 | A | 92 |
 
 ### CUHK
@@ -66,6 +79,8 @@
 | [`cuhk-law-mphil-research-plan-personal-statement`](#cuhk-law-mphil-research-plan-personal-statement) ⭐ | 研究型硕士 / MPhil | 官方要求 | MPhil in Laws | 当前页面 | A | 98 |
 | [`cuhk-phd-proposal-ten-questions`](#cuhk-phd-proposal-ten-questions) ⭐ | 博士 | 官方写作指导 | PhD research proposal | 当前页面 | A- | 97 |
 | [`cuhk-anthropology-hkpfs-project-fit-application`](#cuhk-anthropology-hkpfs-project-fit-application) ⭐ | 博士 | 录取案例 | PhD in Anthropology | 案例记录 | B+ | 94 |
+| [`cuhk-msc-dsbs-admissions-2027`](#cuhk-msc-dsbs-admissions-2027) | 授课型硕士 | 官方要求 | MSc in Data Science and Business Statistics | 特定申请轮次 | A | 94 |
+| [`cuhk-msc-fintech-admissions-2027`](#cuhk-msc-fintech-admissions-2027) | 授课型硕士 | 官方要求 | MSc in Financial Technology | 特定申请轮次 | A | 94 |
 | [`cuhk-psychology-ma-400word-personal-statement`](#cuhk-psychology-ma-400word-personal-statement) | 授课型硕士 | 官方要求 | MA in Psychology | 当前页面 | A | 94 |
 | [`cuhk-sociology-ma-500word-personal-statement`](#cuhk-sociology-ma-500word-personal-statement) | 授课型硕士 | 官方要求 | MA in Sociology | 当前页面 | A | 94 |
 | [`cuhk-social-work-400-500word-personal-statement`](#cuhk-social-work-400-500word-personal-statement) | 授课型硕士 | 官方要求 | Taught postgraduate Social Work programmes | 当前页面 | A | 93 |
@@ -80,8 +95,13 @@
 | [`nus-lkyspp-mpp-mpa-mia-phd-documents`](#nus-lkyspp-mpp-mpa-mia-phd-documents) ⭐ | 多项目 | 官方要求 | LKYSPP MPP / MPA / MIA / PhD | 当前页面 | A | 99 |
 | [`nus-research-sop-core`](#nus-research-sop-core) ⭐ | 研究型硕博 | 官方要求 | PhD / Master's by Research | 当前页面 | A | 99 |
 | [`nus-cs-phd-mandatory-sop`](#nus-cs-phd-mandatory-sop) ⭐ | 博士 | 官方要求 | PhD in Computer Science | 当前页面 | A | 97 |
+| [`nus-mcomp-cs-mandatory-ps-2027`](#nus-mcomp-cs-mandatory-ps-2027) ⭐ | 授课型硕士 | 官方要求 | Master of Computing (Computer Science Specialisation) | 特定申请轮次 | A | 97 |
+| [`nus-mfe-rmi-admissions-2027`](#nus-mfe-rmi-admissions-2027) ⭐ | 授课型硕士 | 官方要求 | MSc in Financial Engineering | 当前页面 | A | 97 |
+| [`nus-msc-dsml-no-mandatory-ps-2027`](#nus-msc-dsml-no-mandatory-ps-2027) ⭐ | 授课型硕士 | 官方例外 / 可选或替代材料 | MSc in Data Science and Machine Learning (DSML) | 特定申请轮次 | A | 97 |
 | [`nus-philosophy-research-interest-writing-sample`](#nus-philosophy-research-interest-writing-sample) | 研究型硕博 | 官方例外 / 可选或替代材料 | Philosophy MA / PhD | 当前页面 | A | 96 |
 | [`nus-history-coursework-ps-writing-sample`](#nus-history-coursework-ps-writing-sample) | 授课型硕士 | 官方要求 | History Graduate Diploma / Master's programmes | 当前页面 | A | 95 |
+| [`nus-mcomp-ai-admissions-2027`](#nus-mcomp-ai-admissions-2027) | 授课型硕士 | 官方要求 | Master of Computing in Artificial Intelligence | 特定申请轮次 | A | 95 |
+| [`nus-mqf-math-admissions-2027`](#nus-mqf-math-admissions-2027) | 授课型硕士 | 官方要求 | MSc in Quantitative Finance | 当前页面 | A | 95 |
 | [`nus-statistics-msc-no-ps-required`](#nus-statistics-msc-no-ps-required) | 授课型硕士 | 官方例外 / 可选或替代材料 | MSc in Statistics | 当前页面 | A | 95 |
 | [`nus-sustainable-healthcare-300word-sop`](#nus-sustainable-healthcare-300word-sop) | 授课型硕士 | 官方要求 | MSc in Sustainable Healthcare | 特定申请轮次 | A | 94 |
 | [`nus-international-business-law-heartfelt-sop`](#nus-international-business-law-heartfelt-sop) | 授课型硕士 | 录取案例 | Master's in International Business Law | 案例记录 | B | 87 |
@@ -94,10 +114,13 @@
 |---|---|---|---|---|---:|---:|
 | [`ntu-nbs-phd-proposal-objectives`](#ntu-nbs-phd-proposal-objectives) ⭐ | 博士 | 官方要求 | Nanyang Business School PhD | 当前页面 | A | 99 |
 | [`ntu-research-personal-statement-and-proposal`](#ntu-research-personal-statement-and-proposal) ⭐ | 研究型硕博 | 官方要求 | Research programmes | 当前页面 | A | 99 |
+| [`ntu-mfe-admissions-2027`](#ntu-mfe-admissions-2027) ⭐ | 授课型硕士 | 官方要求 | MSc in Financial Engineering | 特定申请轮次 | A | 97 |
 | [`ntu-msba-admitted-sop-two-questions-2020`](#ntu-msba-admitted-sop-two-questions-2020) ⭐ | 授课型硕士 | 录取案例 | MSc in Business Analytics | 历史材料 | B+ | 96 |
 | [`ntu-nanyang-mba-compulsory-essays`](#ntu-nanyang-mba-compulsory-essays) | MBA / 专业管理项目 | 官方要求 | Nanyang MBA | 当前页面 | A | 96 |
 | [`ntu-psychology-500word-track-personal-statement`](#ntu-psychology-500word-track-personal-statement) | 授课型硕士 | 官方要求 | MSc in Psychology | 当前页面 | A | 96 |
 | [`ntu-chinese-medicine-500word-sop`](#ntu-chinese-medicine-500word-sop) | 授课型硕士 | 官方要求 | MSc in Chinese Medicine | 当前页面 | A | 95 |
+| [`ntu-msai-admissions-2027`](#ntu-msai-admissions-2027) | 授课型硕士 | 官方要求 | MSc in Artificial Intelligence (MSAI) | 当前页面 | A | 94 |
+| [`ntu-msds-admissions-2027`](#ntu-msds-admissions-2027) | 授课型硕士 | 官方要求 | MSc in Data Science (MSDS) | 当前页面 | A | 94 |
 | [`ntu-nanyang-mba-apec-scholar-essay-case`](#ntu-nanyang-mba-apec-scholar-essay-case) ⭐ | MBA / 专业管理项目 | 录取案例 | Nanyang MBA | 历史材料 | B+ | 93 |
 | [`ntu-phd-full-scholarship-authentic-sop`](#ntu-phd-full-scholarship-authentic-sop) ⭐ | 博士 | 录取案例 | PhD programme | 历史材料 | B | 91 |
 
@@ -168,6 +191,99 @@ HKU 文学院 PhD 研究计划通常为双倍行距 4–5 页，需说明明确�
 - 申请者仍需核对具体学系网页和当年表格
 
 **标签：** `arts` `mphil` `phd` `research_proposal` `methodology` `originality`
+
+---
+
+### hku-mdasc-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** Master of Data Science (MDASC)
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 95
+- **文书组件：** cv, academic_transcript
+- **原始来源：** [MDASC Admissions 2027-28](https://mdasc.cds.hku.hk/admissions-2027-28/)（HKU School of Computing and Data Science）
+
+**摘要与拆解**
+
+HKU 数据科学硕士要求申请者在大学或同等阶段修读过微积分与代数、计算机编程、基础统计三类先修课（工科本科天然覆盖）。2027/28 轮次主轮截止 2026-12-01，补录轮（Clearing）截止 2027-04-30，全日制名额约 118 人。
+
+**值得学习**
+
+- 先修课要求明确且量化工科极易满足，不限制必须为 CS 本科
+- 材料应清晰标出数学、统计与编程先修课及对应的数据建模项目
+
+**注意点**
+
+- 全日制名额有限（约 118 人），主轮结束后补录轮竞争更激烈
+
+**标签：** `data_science` `coursework_master` `hku`
+
+---
+
+### hku-msc-ai-optional-ps-2027
+
+- **记录类型：** 官方例外 / 可选或替代材料
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Artificial Intelligence
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 94
+- **文书组件：** optional_personal_statement, optional_cv
+- **原始来源：** [MSc(AI) Frequently Asked Questions](https://www.mscai.hku.hk/frequently-asked-questions/)（HKU Department of Mathematics & School of Computing and Data Science）
+
+**摘要与拆解**
+
+HKU 人工智能硕士由数学系牵头并与计算与数据科学学院合办（含 12 学分独立 AI 研究项目）。官方 FAQ 明确说明 CV、Personal Statement、推荐信和 GRE/GMAT 均非必交项；要求具备线代、微积分、概率论、基础统计与编程知识，2027 补录轮截止 2027-02-01。
+
+**值得学习**
+
+- 数学系主导，对数理和工科背景友好；无强制材料负担
+- 若跨专业或有强 ML/量化建模项目，附交一份精炼 CV + 400–600 词 PS 补充证据更稳妥
+
+**注意点**
+
+- 提交后不可修改网申内容，上传前需一次确认所有补充材料
+
+**标签：** `artificial_intelligence` `optional_statement` `official_exception` `coursework_master` `hku`
+
+---
+
+### hku-msc-ftda-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Financial Technology and Data Analytics (FTDA)
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 94
+- **文书组件：** cv, optional_personal_statement
+- **原始来源：** [MSc in Financial Technology and Data Analytics](https://mscftda.cds.hku.hk/)（HKU School of Computing and Data Science）
+
+**摘要与拆解**
+
+HKU 金融科技与数据分析硕士由计算与数据科学学院开设，基础课程横跨计算、统计、金融与法律。2027/28 非本地生学费预计 HK$375,000，申请已开放，适合希望把数据分析与工程能力落到金融科技场景的申请者。
+
+**值得学习**
+
+- 依托港大计算与数据科学学院，兼顾计算、统计和金融落地
+- 文书与 CV 重点展示金融数据处理、建模与系统实现经历
+
+**注意点**
+
+- 具体当轮文书必选/可选状态需在港大网申材料页核对最新说明
+
+**标签：** `fintech` `data_analytics` `coursework_master` `hku`
 
 ---
 
@@ -371,6 +487,68 @@ HKUST 个性化跨学科研究项目要求申请者先联系并取得拟任导�
 
 ---
 
+### hkust-mafm-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Financial Mathematics (MAFM)
+- **申请轮次：** 2027
+- **要求状态：** 当前页面
+- **结果：** 不适用 / 未公开
+- **奖学金：** MAFM Admission Scholarships (auto-considered, no separate application)
+- **证据等级 / 参考度：** A / 97
+- **文书组件：** personal_statement, cv, academic_transcript
+- **原始来源：** [Admission Information - MSc in Financial Mathematics](https://mafm.hkust.edu.hk/admission-information)（HKUST Department of Mathematics）
+
+**摘要与拆解**
+
+HKUST 金融数学硕士为 1.5 年全日制（36 学分），明确接收数学、工程或物理科学本科毕业生，滚动评审并择优发放面试/笔试或直录，所有申请者自动参评入学奖学金。
+
+**值得学习**
+
+- 明确欢迎工程类本科，1.5 年学制留出暑期 Quant 实习窗口
+- 材料和面试准备应围绕概率统计、数值计算与量化策略/建模实战展开
+
+**注意点**
+
+- 滚动录取且竞争激烈，早申优势明显；IELTS 要求总分 6.5（单项不低于 5.5）
+
+**标签：** `quant_finance` `financial_mathematics` `coursework_master` `hkust`
+
+---
+
+### hkust-msc-ddm-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Data-Driven Modeling (DDM)
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 97
+- **文书组件：** personal_statement, cv, academic_transcript
+- **原始来源：** [MSc in Data-Driven Modeling (2027/28 Catalog)](https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ddm/)（HKUST Program & Course Catalog）
+
+**摘要与拆解**
+
+HKUST 数据建模硕士接收理工科本科生，核心训练涵盖科学计算、统计学习、随机过程时间序列建模与数据驱动优化，并允许经批准跨选最多 3 学分金融数学（MAFM）课程。2027/28 秋季分三轮截止（2026-11-01、2027-02-15、2027-04-15）。
+
+**值得学习**
+
+- 对理工科本科零专业壁垒，课程直接对应时间序列、随机过程、统计学习与优化
+- 允许跨选 MAFM 金融数学课程，非常适合写“工程/数理背景转向 ML Quant 建模”的主线
+
+**注意点**
+
+- 滚动评审，建议赶在 2 月中旬第二轮前提交
+
+**标签：** `data_science` `stochastic_modeling` `quant_finance` `coursework_master` `hkust`
+
+---
+
 ### hkust-mpp-sop-interests-goals-path
 
 - **记录类型：** 官方要求
@@ -434,6 +612,68 @@ HKUST IIP FAQ 指出，SOP 的关键任务之一是证明拟议课题具有真�
 - 仅证明主题横跨两个名词不足以证明真正的跨学科需求
 
 **标签：** `interdisciplinary` `programme_fit` `research_plan` `official_guidance`
+
+---
+
+### hkust-msc-fintech-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Financial Technology
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 94
+- **文书组件：** personal_statement, cv, academic_transcript
+- **原始来源：** [MSc in Financial Technology](https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-fintech)（HKUST School of Engineering）
+
+**摘要与拆解**
+
+HKUST 金融科技硕士由商学院、工学院与理学院联合授课（30 学分，须在三院各至少选修 1 门课）。偏好编程与数学背景，全日制不要求工作经验，GRE/GMAT 强烈推荐但非强制；2027/28 秋季截止为 2026-12-01（R1）与 2027-03-01（R2）。
+
+**值得学习**
+
+- 跨三院选课结构清晰，文书里很容易结合具体技术栈和金融场景写清选课规划
+- 全日制应届生可直申，编程与数学背景直接加分
+
+**注意点**
+
+- 学费较高（2027/28 届 HK$405,000）；数学基础偏弱者可能被要求加修 2 学分数学先修课
+
+**标签：** `fintech` `quant_finance` `coursework_master` `hkust`
+
+---
+
+### hkust-msc-bdt-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Big Data Technology (BDT)
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 93
+- **文书组件：** personal_statement, cv, academic_transcript
+- **原始来源：** [MSc in Big Data Technology (2027/28 Catalog)](https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt)（HKUST Program & Course Catalog）
+
+**摘要与拆解**
+
+HKUST 大数据科技硕士由计算机系与数学系合办（1 年全日制、30 学分），包含企业合作独立项目。要求计算机工程、计算机科学、数学或相关本科（其他学科需 IT 与数学相关工作经验）；2027/28 秋季截止 2026-12-01（R1）与 2027-03-01（R2）。
+
+**值得学习**
+
+- 计算机与数学两系合办，兼顾大数据系统基础设施与数据挖掘算法
+- 非纯 CS 工科申请时，应在文书与 CV 中明确给出算法、数据结构与数学课程/项目证据
+
+**注意点**
+
+- 非 CS/数学相关本科按字面要求需相关工作经验，跨专业应届生需强化技术背书
+
+**标签：** `big_data` `computer_science` `coursework_master` `hkust`
 
 ---
 
@@ -601,6 +841,68 @@ CUHK 研究院官方故事记录了意大利申请者 Gabriella Angelini 获录�
 - 录取与 HKPFS 结果不能证明文书是唯一或决定性因素
 
 **标签：** `anthropology` `phd` `hkpfs` `supervisor_fit` `research_project` `international`
+
+---
+
+### cuhk-msc-dsbs-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Data Science and Business Statistics
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 94
+- **文书组件：** cv, academic_transcript
+- **原始来源：** [MSc in Data Science and Business Statistics](https://www.gs.cuhk.edu.hk/programmes/science/msc-data-science-and-business-statistics)（CUHK Graduate School (Faculty of Science)）
+
+**摘要与拆解**
+
+CUHK 数据科学与商业统计硕士由理学院开设，偏重统计建模与数据分析应用。2027/28 轮次优先轮截止 2026-12-31，最终轮截止 2027-02-28，滚动评审、录满即止。
+
+**值得学习**
+
+- 学费相对亲民，且统计与数据建模课程体系扎实
+- 12 月底优先轮与 2 月底最终轮仍可赶上
+
+**注意点**
+
+- 滚动录满即止，建议在优先轮前后尽快递交完整材料
+
+**标签：** `data_science` `statistics` `coursework_master` `cuhk`
+
+---
+
+### cuhk-msc-fintech-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Financial Technology
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 94
+- **文书组件：** cv, academic_transcript
+- **原始来源：** [MSc in Financial Technology](https://www.gs.cuhk.edu.hk/programmes/engineering/msc-financial-technology)（CUHK Graduate School (Faculty of Engineering)）
+
+**摘要与拆解**
+
+CUHK 金融科技硕士由工程学院开设，偏好工程、理科、数学或金融商科本科，并看重成绩单中的微积分、线代、概率及现代编程语言（C/C++/Java/Python）训练。2027/28 分四轮滚动截止（2026-10-02、2026-11-06、2026-12-31、2027-02-28）。
+
+**值得学习**
+
+- 明确把工程背景和 Python/C++ 等编程成绩列为优先考察项
+- 四轮截止日期明确，2026-12-31 与 2027-02-28 仍有申请窗口
+
+**注意点**
+
+- 港中大工程学院授课硕多不单设强制 PS，需在 CV 与成绩单中直接突出数理与代码能力
+
+**标签：** `fintech` `engineering` `coursework_master` `cuhk`
 
 ---
 
@@ -903,6 +1205,101 @@ NUS 计算机科学博士强制提交 SOP 与 CV。SOP 应简洁说明申请原�
 
 ---
 
+### nus-mcomp-cs-mandatory-ps-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** Master of Computing (Computer Science Specialisation)
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 97
+- **文书组件：** personal_statement, cv, referee_reports
+- **原始来源：** [MComp (CS Specialisation): Application Information](https://www.comp.nus.edu.sg/programmes/pg/mcs/application/)（NUS School of Computing）
+
+**摘要与拆解**
+
+NUS 计算机硕士（CS 方向）2027 年 8 月入学申请期为 2026-10-01 至 2027-01-31（全年仅 8 月一次入学）。网申必交清单明确包含 Personal Statement、成绩单、语言成绩、GRE/GMAT/GATE 成绩和推荐人信息。
+
+**值得学习**
+
+- Personal Statement 为明确必交件，适合系统阐述 CS 核心基础、工程项目和研究/职业方向
+- 早申有机会获得提前录取（early admission offers）
+
+**注意点**
+
+- 强制要求提交 GRE/GMAT/GATE 之一，且需官方送分
+- CS 专修方向偏好计算类本科；非 CS 应届工科建议同步评估 General Track
+
+**标签：** `computer_science` `coursework_master` `personal_statement` `gre_gmat` `nus`
+
+---
+
+### nus-mfe-rmi-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Financial Engineering
+- **申请轮次：** 2027
+- **要求状态：** 当前页面
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 97
+- **文书组件：** statement_of_purpose, cv, referee_reports
+- **原始来源：** [MFE Application Instructions](https://rmi.nus.edu.sg/mfe-program/application/)（NUS Risk Management Institute）
+
+**摘要与拆解**
+
+NUS 金融工程硕士由风险管理研究所（RMI）开设，提供 8 月和 1 月两季入学（8 月入学申请期为前一年 7 月 1 日至当年 2 月 15 日；1 月入学为前一年 3 月 1 日至 5 月 31 日）。通过 NUS GDA3 滚动评审，当轮未获录取者自动进入后续轮次复审。
+
+**值得学习**
+
+- 双季入学与自动滚轮机制，时间规划灵活
+- 写作和材料重点应聚焦数理建模、编程实现与金融工程职业路径的衔接
+
+**注意点**
+
+- 8 月入学主周期持续七个半月，越靠后名额越紧张
+
+**标签：** `quant_finance` `financial_engineering` `coursework_master` `nus`
+
+---
+
+### nus-msc-dsml-no-mandatory-ps-2027
+
+- **记录类型：** 官方例外 / 可选或替代材料
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Data Science and Machine Learning (DSML)
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 97
+- **文书组件：** cv, optional_personal_statement
+- **原始来源：** [MSc DSML Prospective Students](https://www.math.nus.edu.sg/cdsml/ms-dsml/dsml-prospective-students/)（NUS Department of Mathematics）
+
+**摘要与拆解**
+
+NUS 数据科学与机器学习硕士（数学系牵头，5 门核心 + 5 门选修共 40 学分）2027 年 8 月常规轮截止 2027-01-31。官方明确不需要推荐信和 GRE，Personal Statement 为可选项；须提交 CV、成绩单、语言成绩及不少于 SGD 30,000 的资金证明。
+
+**值得学习**
+
+- 对工科、数理与量化背景非常友好，课程兼顾 CS、数学、统计与 ML/AI
+- 因为免推荐信和 GRE，如果选择附交可选 PS，用 400–600 词补足跨专业编程与建模项目证据会很有效
+
+**注意点**
+
+- 材料极简意味着成绩单核心课（CS/统计/数学）与 CV 承担绝大部分初筛权重
+- 强制要求在申请阶段上传至少 SGD 30,000 的资金证明
+
+**标签：** `data_science` `machine_learning` `optional_statement` `official_exception` `nus`
+
+---
+
 ### nus-philosophy-research-interest-writing-sample
 
 - **记录类型：** 官方例外 / 可选或替代材料
@@ -966,6 +1363,68 @@ NUS 历史学授课型研究生项目要求不超过 1,000 词的个人陈述，
 - 个人陈述和写作样本都不能代替对原始材料和史学方法的实际理解
 
 **标签：** `history` `coursework_master` `personal_statement` `writing_sample` `1000_words`
+
+---
+
+### nus-mcomp-ai-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** Master of Computing in Artificial Intelligence
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 95
+- **文书组件：** personal_statement, cv, referee_reports
+- **原始来源：** [MComp in AI: Admission Requirements](https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/admissions/)（NUS School of Computing）
+
+**摘要与拆解**
+
+NUS 人工智能计算硕士面向计算与数学基础扎实、希望在工业界或研究方向深入 AI 的申请者。要求计算类荣誉学位，或相关学科荣誉学位加 2 年 IT 行业经验；2027 年 8 月入学截止 2027-01-31，语言最低 TOEFL iBT 90 或 IELTS 6.0。
+
+**值得学习**
+
+- 明确偏好数学训练扎实且有相关 AI 项目或工作经历的申请者
+- 5000 级课程多安排在晚间，兼顾实战项目与实习弹性
+
+**注意点**
+
+- 非计算类本科按字面门槛需 2 年 IT 行业经验，应届非 CS 申请者需结合自身课程结构谨慎评估
+
+**标签：** `artificial_intelligence` `computer_science` `coursework_master` `nus`
+
+---
+
+### nus-mqf-math-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Quantitative Finance
+- **申请轮次：** 2027
+- **要求状态：** 当前页面
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 95
+- **文书组件：** cv, academic_transcript
+- **原始来源：** [MSc in Quantitative Finance by Coursework](https://www.math.nus.edu.sg/pg/mqf/)（NUS Department of Mathematics）
+
+**摘要与拆解**
+
+NUS 量化金融硕士由数学系开设，全日制 1–2 年完成，可选修经济系及统计与数据科学系课程。项目偏重数理推导与量化方法，在准备材料时应突出概率论、随机过程、统计建模和代码落地能力。
+
+**值得学习**
+
+- 数学系主导且允许跨选统计与数据科学系课程，适合偏数理与研究型 Quant 路线
+- 学制 1–2 年可灵活安排实习与求职节奏
+
+**注意点**
+
+- 数学先修深度要求高于一般商科金融硕士
+
+**标签：** `quant_finance` `mathematics` `coursework_master` `nus`
 
 ---
 
@@ -1202,6 +1661,39 @@ NTU 研究型项目申请指南把个人陈述定义为说明学术历程、研�
 
 ---
 
+### ntu-mfe-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Financial Engineering
+- **申请轮次：** 2027
+- **要求状态：** 特定申请轮次
+- **结果：** 不适用 / 未公开
+- **奖学金：** 无公开信息
+- **证据等级 / 参考度：** A / 97
+- **文书组件：** cv, referee_reports, video_identification
+- **原始来源：** [MSc Financial Engineering Admissions](https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-financial-engineering/admissions)（NTU Nanyang Business School）
+
+**摘要与拆解**
+
+NTU 金融工程硕士面向应用数学、统计、计算机、工程、经济等量化背景本科生，不强制要求工作经验。2027 年 7 月入学分三轮滚动评审（2026-11-30、2027-01-31、2027-03-31），须提交不超过 3 页的 CV、线下 GRE/GMAT 成绩、语言成绩与两封推荐信，并完成网申视频核验与入学面试。
+
+**值得学习**
+
+- 对工程与数理本科开放度高，不需要全职工作经验
+- 三轮截止时间清晰，滚动评审下早申更容易提前拿到面试机会
+- CV 明确限制在 3 页以内，便于集中展示数学、编程与量化项目成果
+
+**注意点**
+
+- GRE/GMAT 和 TOEFL/IELTS 仅接受 2023-12-31 之后的线下考试成绩，不认家考
+- 入学须修读必修的数学预备课程（Mathematics Preparatory Course）
+
+**标签：** `quant_finance` `financial_engineering` `coursework_master` `gre_gmat` `ntu`
+
+---
+
 ### ntu-msba-admitted-sop-two-questions-2020
 
 - **记录类型：** 录取案例
@@ -1331,6 +1823,70 @@ NTU 中医学理学硕士要求少于 500 词的 SOP，说明申请动机、职�
 - 页面对应具体项目，不能外推至 NTU 其他生命科学硕士
 
 **标签：** `chinese_medicine` `coursework_master` `statement_of_purpose` `500_words` `career_goals`
+
+---
+
+### ntu-msai-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Artificial Intelligence (MSAI)
+- **申请轮次：** 2027
+- **要求状态：** 当前页面
+- **结果：** 不适用 / 未公开
+- **奖学金：** CCDS PGC Study Award (up to S$10,000, auto-considered for AY2027)
+- **证据等级 / 参考度：** A / 94
+- **文书组件：** cv, academic_transcript
+- **原始来源：** [Master of Science in Artificial Intelligence (MSAI)](https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-artificial-intelligence)（NTU College of Computing and Data Science）
+
+**摘要与拆解**
+
+NTU 人工智能硕士要求计算机科学、计算机工程或具备扎实数学训练的相关学科荣誉学位（若为普通学士学位则需 2 年相关行业经验）。AY2027 入学自动纳入 CCDS PGC Study Award 奖学金评定，无需单独申请。
+
+**值得学习**
+
+- 数学训练扎实的相关工科背景可按 honours 通道直接申请
+- 课程覆盖 ML/AI 核心系统设计，2027 届自动参评最高 S$10,000 院系奖学金
+
+**注意点**
+
+- 语言门槛偏高（TOEFL iBT >= 100 或 IELTS >= 6.5）
+- 非 CS 本科需在成绩单和 CV 中突出数学基础与 AI/算法工程项目
+
+**标签：** `artificial_intelligence` `machine_learning` `coursework_master` `ntu`
+
+---
+
+### ntu-msds-admissions-2027
+
+- **记录类型：** 官方要求
+- **研究生路径：** 授课型硕士
+- **申请路径：** taught_postgraduate
+- **专业 / 项目：** MSc in Data Science (MSDS)
+- **申请轮次：** 2027
+- **要求状态：** 当前页面
+- **结果：** 不适用 / 未公开
+- **奖学金：** CCDS PGC Study Award (up to S$10,000, auto-considered for AY2027)
+- **证据等级 / 参考度：** A / 94
+- **文书组件：** cv, portal_motivation_entry
+- **原始来源：** [Master of Science in Data Science (MSDS)](https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-data-science-(msds))（NTU College of Computing and Data Science）
+
+**摘要与拆解**
+
+NTU 数据科学硕士要求提交 CV、成绩单与语言成绩，并在网申门户内直接填写 GPA 与申请该项目的原因（reason for pursuing the programme）；GRE 与推荐信均为可选。
+
+**值得学习**
+
+- 门户内的申请理由栏承担了短版 SOP 功能，适合直入主题写清数据建模经历与目标
+- GRE 与推荐信非必交，材料准备轻量
+
+**注意点**
+
+- 无独立长文书槽位，核心筛选高度依赖成绩单数学/编程课程与 CV 项目密度
+- 全日制标准学制 1 年（2 学期），节奏紧凑
+
+**标签：** `data_science` `coursework_master` `portal_short_answer` `ntu`
 
 ---
 

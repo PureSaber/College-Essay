@@ -1,6 +1,6 @@
 # HKU / HKUST / CUHK / NUS / NTU 研究生文书要求
 
-最后核验：**2026-08-29**（各项目题目与字数可能随轮次调整，提交前请以当年申请门户为准）
+最后核验：**2026-12-21**（各项目题目与字数可能随轮次调整，提交前请以当年申请门户为准）
 
 ## 先分清四类路径
 
@@ -10,6 +10,29 @@
 | MPhil / 研究型硕士 | Research proposal / research plan、SOP 或 research-interest statement、CV、推荐信 | 证明问题可研究、方法可执行、申请者具备基础训练，并与导师或研究群匹配 |
 | PhD | Research proposal、SOP / Statement of Intent、writing sample、导师偏好 | 证明研究潜力、原创问题、文献位置、方法、长期研究动机和学术匹配 |
 | MBA / 专业管理项目 | 多道申请短文、职业目标文书、领导力案例、奖学金附加文书 | 证明职业轨迹、判断力、领导潜力、可贡献的经验，以及读项目的时机与回报逻辑 |
+
+## Quant / 金工 / CS / AI / 数据科学速查（2027 轮次）
+
+面向工科、数理与计算背景申请者整理的 17 个高频授课型项目（详细条款与官方链接见 [`graduate-case-notes.md`](graduate-case-notes.md)）：
+
+| 学校 | 项目 | 文书 / 核心材料 | 2027 轮次关键节点 |
+|---|---|---|---|
+| **NTU** | MSc Financial Engineering (MFE) | CV（<=3 页）+ 线下 GRE/GMAT + 2 推荐信 + 面试 | R2 2027-01-31 / R3 2027-03-31 |
+| **NTU** | MSc Artificial Intelligence (MSAI) | CV + 成绩单；TOEFL >= 100 / IELTS >= 6.5 | AY2027 官网滚动 |
+| **NTU** | MSc Data Science (MSDS) | CV + 网申门户申请理由；GRE/推荐信可选 | AY2027 官网滚动 |
+| **NUS** | MSc Financial Engineering (RMI) | SOP + CV + 推荐信，自动滚轮复审 | 8 月入学 2027-02-15 |
+| **NUS** | MSc Quantitative Finance (MQF) | 数学系主导，看重数理与统计建模背景 | 以数学系官网为准 |
+| **NUS** | MSc Data Science & ML (DSML) | **免推荐信与 GRE，PS 可选**；须 SGD 30,000 资金证明 | Regular 2027-01-31 |
+| **NUS** | MComp (CS / AI) | **必交 Personal Statement** + GRE/GMAT/GATE + 推荐信 | 2027-01-31 |
+| **HKUST** | MSc Financial Mathematics (MAFM) | 欢迎工程/数学/物理本科，滚动面试/笔试 | 滚动早申优先 |
+| **HKUST** | MSc Financial Technology | 偏好编程+数学，GRE/GMAT 推荐非强制 | R2 2027-03-01 |
+| **HKUST** | MSc Data-Driven Modeling (DDM) | 理工科直申，可跨选最多 3 学分 MAFM 课 | R2 2027-02-15 / R3 2027-04-15 |
+| **HKUST** | MSc Big Data Technology (BDT) | 偏好 CS/CE/数学本科，含企业独立项目 | R2 2027-03-01 |
+| **HKU** | MSc FinTech & Data Analytics (FTDA) | 计算与数据科学学院开设，涵盖计算/统计/金融 | 2027/28 轮次开放中 |
+| **HKU** | Master of Data Science (MDASC) | 须修过微积分与代数、编程、基础统计先修课 | Clearing 2027-04-30 |
+| **HKU** | MSc Artificial Intelligence | **CV、PS、推荐信、GRE/GMAT 均可选** | Clearing 2027-02-01 |
+| **CUHK** | MSc Financial Technology | 工程学院开设，偏好数学与 C/C++/Java/Python 背景 | R3 2026-12-31 / R4 2027-02-28 |
+| **CUHK** | MSc Data Science & Business Statistics | 统计与数据建模导向，滚动录满即止 | Priority 2026-12-31 / Final 2027-02-28 |
 
 ## HKU
 
