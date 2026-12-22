@@ -23,7 +23,8 @@
 | **NUS** | MSc Financial Engineering (RMI) | SOP + CV + 推荐信，自动滚轮复审 | 8 月入学 2027-02-15 |
 | **NUS** | MSc Quantitative Finance (MQF) | 数学系主导，看重数理与统计建模背景 | Regular 2027-01-31 |
 | **NUS** | MSc Data Science & ML (DSML) | **免推荐信与 GRE，PS 可选**；须 SGD 30,000 资金证明 | Regular 2027-01-31 |
-| **NUS** | MComp (CS / AI) | **必交 Personal Statement** + GRE/GMAT/GATE + 推荐信 | 2027-01-31 |
+| **NUS** | MComp (CS) | **必交 Personal Statement** + GRE/GMAT/GATE + 推荐信 | 2027-01-31 |
+| **NUS** | MComp (AI) | **必交 Personal Statement** + GRE/GMAT/GATE + 推荐信（需计算机荣誉学位，或相关学位配 2 年 IT 经验） | 2027-01-31 |
 | **HKUST** | MSc Financial Mathematics (MAFM) | 欢迎工程/数学/物理本科，滚动面试/笔试 | 滚动早申优先 |
 | **HKUST** | MSc Financial Technology | 偏好编程+数学，GRE/GMAT 推荐非强制 | R2 2027-03-01 |
 | **HKUST** | MSc Data-Driven Modeling (DDM) | 理工科直申，可跨选最多 3 学分 MAFM 课 | R2 2027-02-15 / R3 2027-04-15 |
