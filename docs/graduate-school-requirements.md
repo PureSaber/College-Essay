@@ -13,7 +13,7 @@
 
 ## Quant / 金工 / CS / AI / 数据科学速查（2027 轮次）
 
-面向工科、数理与计算背景申请者整理的 25 个高频授课型项目（详细条款与官方链接见 [`graduate-case-notes.md`](graduate-case-notes.md)）：
+面向工科、数理与计算背景申请者整理的 31 个高频授课型项目（详细条款与官方链接见 [`graduate-case-notes.md`](graduate-case-notes.md)）：
 
 | 学校 | 项目 | 文书 / 核心材料 | 2027 轮次关键节点 |
 |---|---|---|---|
@@ -41,6 +41,12 @@
 | **HKUST** | MSc Information Technology (MSIT) | 工科转 CS/软件友好，滚动评审 | 滚动早申优先 |
 | **HKU** | Master of Statistics (MStat) | 须具微积分/矩阵/统计/线性模型基础，全日制约 138 人 | Clearing 2027-04-30 |
 | **NUS** | MSc Mathematics (by Coursework) | 数学或强数学训练本科（40 学分）；须 SGD 30,000 资金证明 | Regular 2027-03-15 |
+| **CUHK** | MSc Risk Management Science & Data Analytics (RMSDA) | 含金融时序/高维因子分析，收工程本科，须面试 | Priority 2026-12-31 / Final 2027-02-28 |
+| **CUHK** | MSc Artificial Intelligence | 工程学院开设，偏好工程/理科本科 | R3 2026-12-31 / Final 2027-02-28 |
+| **NTU** | MSc Financial Technology (SPMS) | 技术分支 IPA 收工程/量化，含 NTU–SJTU 联合通道，GRE 可选 | B3 2027-01-31 / B4 2027-03-31 |
+| **NTU** | MSc Analytics (SPMS) | 数学系开设，偏好工程/数理/CS 量化本科，GRE 可选 | 2027-03-31 |
+| **NUS** | MSc Business Analytics (MSBA) | **必交 <=350 词短文或 3 分钟视频**（偏好视频）；接受线上 GRE/GMAT | 2027-01-31 |
+| **HKUST** | MSc Artificial Intelligence | 偏好 CS/CE 及相关本科（非相关须 2 年经验） | R2 2027-03-01 |
 
 ## HKU
 

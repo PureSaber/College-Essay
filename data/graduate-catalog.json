@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "last_updated": "2026-12-21",
   "scope": {
     "regions": [
@@ -3381,6 +3381,316 @@
         "applied_mathematics",
         "coursework_master",
         "nus"
+      ]
+    },
+    {
+      "id": "cuhk-msc-rmsda-admissions-2027",
+      "record_type": "official_requirement",
+      "universities": [
+        "CUHK"
+      ],
+      "primary_university": "CUHK",
+      "region": "Hong Kong",
+      "degree_level": "graduate",
+      "programme_type": "coursework_master",
+      "application_route": "taught_postgraduate",
+      "program": "MSc in Risk Management Science and Data Analytics (RMSDA)",
+      "cycle": "2027",
+      "requirement_status": "cycle_specific",
+      "outcome": null,
+      "scholarship": null,
+      "evidence_tier": "A",
+      "quality_score": 96,
+      "featured": false,
+      "document_types": [
+        "cv",
+        "academic_transcript",
+        "interview"
+      ],
+      "source": {
+        "title": "MSc in Risk Management Science and Data Analytics",
+        "url": "https://www.gs.cuhk.edu.hk/programmes/science/msc-risk-management-science-and-data-analytics",
+        "platform": "CUHK Graduate School (Department of Statistics)",
+        "source_type": "official_admissions_page",
+        "published_at": null
+      },
+      "copyright": {
+        "full_text_in_repo": false,
+        "policy": "link_and_original_analysis_only",
+        "license": "source retains copyright"
+      },
+      "summary_zh": "CUHK 风险管理科学与数据分析硕士由统计系开设并获英国皇家统计学会（RSS）认证，明确接收工程、理科、金融、经济或商科二等荣誉及以上本科生，须参加面试。核心课程直接覆盖金融时间序列（ARCH/GARCH/多元时序）与高维数据分析（PCA/因子分析）；2027/28 优先轮截止 2026-12-31，最终轮截止 2027-02-28。",
+      "strengths": [
+        "工程与数理背景直接对口，课程里的金融时间序列与高维因子分析高度贴合 ML Quant 方向",
+        "学费相对友好（全日制 HK$202,000），且不要求必须有商科或金融本科背景"
+      ],
+      "limitations": [
+        "滚动审理录满即止，且面试环节权重高，需提前准备数理统计与项目问答"
+      ],
+      "tags": [
+        "risk_management",
+        "quant_finance",
+        "time_series",
+        "data_analytics",
+        "coursework_master",
+        "cuhk"
+      ]
+    },
+    {
+      "id": "cuhk-msc-ai-admissions-2027",
+      "record_type": "official_requirement",
+      "universities": [
+        "CUHK"
+      ],
+      "primary_university": "CUHK",
+      "region": "Hong Kong",
+      "degree_level": "graduate",
+      "programme_type": "coursework_master",
+      "application_route": "taught_postgraduate",
+      "program": "MSc in Artificial Intelligence",
+      "cycle": "2027",
+      "requirement_status": "cycle_specific",
+      "outcome": null,
+      "scholarship": null,
+      "evidence_tier": "A",
+      "quality_score": 95,
+      "featured": false,
+      "document_types": [
+        "cv",
+        "academic_transcript"
+      ],
+      "source": {
+        "title": "MSc in Artificial Intelligence",
+        "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-artificial-intelligence",
+        "platform": "CUHK Graduate School (Faculty of Engineering)",
+        "source_type": "official_admissions_page",
+        "published_at": null
+      },
+      "copyright": {
+        "full_text_in_repo": false,
+        "policy": "link_and_original_analysis_only",
+        "license": "source retains copyright"
+      },
+      "summary_zh": "CUHK 人工智能硕士由工程学院开设，明确偏好工程或理科本科生（非理工科本科则需至少 2 年相关工作经验）。2027/28 分四轮滚动审理（前两轮已过，第 3 轮截止 2026-12-31，最终轮截止 2027-02-28）。",
+      "strengths": [
+        "明确欢迎广义工程与理科应届生，不局限于纯 CS 本科",
+        "CV 与成绩单重点展示机器学习、深度学习、算法工程与数学先修课即可"
+      ],
+      "limitations": [
+        "滚动录满即止，建议赶在 12 月底第 3 轮前提交"
+      ],
+      "tags": [
+        "artificial_intelligence",
+        "machine_learning",
+        "engineering",
+        "coursework_master",
+        "cuhk"
+      ]
+    },
+    {
+      "id": "ntu-msc-fintech-admissions-2027",
+      "record_type": "official_requirement",
+      "universities": [
+        "NTU"
+      ],
+      "primary_university": "NTU",
+      "region": "Singapore",
+      "degree_level": "graduate",
+      "programme_type": "coursework_master",
+      "application_route": "taught_postgraduate",
+      "program": "MSc in Financial Technology",
+      "cycle": "2027",
+      "requirement_status": "cycle_specific",
+      "outcome": null,
+      "scholarship": "SPMS MSc Studentship (all applicants auto-considered, shortlisted for interview)",
+      "evidence_tier": "A",
+      "quality_score": 96,
+      "featured": false,
+      "document_types": [
+        "cv",
+        "academic_transcript"
+      ],
+      "source": {
+        "title": "MSc in Financial Technology",
+        "url": "https://www.ntu.edu.sg/spms/about-us/mathematics/grad/msc-in-financial-technology",
+        "platform": "NTU School of Physical and Mathematical Sciences (SPMS)",
+        "source_type": "official_admissions_page",
+        "published_at": null
+      },
+      "copyright": {
+        "full_text_in_repo": false,
+        "policy": "link_and_original_analysis_only",
+        "license": "source retains copyright"
+      },
+      "summary_zh": "NTU 金融科技硕士由数理学院（SPMS）数学系开设（30 AU、1 年全日制），分设偏技术的 Intelligent Process Automation（IPA）与偏管理的 Digital Financial Services（DFS）两方向；此外提供 NTU–SJTU 联合通道（第一学期在上海交大修读金融机器学习、Python 数据分析与风险统计等必修课）。接收量化与工程本科，GRE/GMAT 可选；2027 轮次 Batch 3 截止 2027-01-31，Batch 4 截止 2027-03-31。",
+      "strengths": [
+        "IPA 技术方向直接对口工程与量化本科，课程覆盖金融机器学习与风险分析",
+        "提供 NTU–SJTU 联合培养通道，且 GRE/GMAT 与工作经验均为可选加分项"
+      ],
+      "limitations": [
+        "若同时申请 IPA 与 DFS 两个分支需分别提交两份申请；拿到 offer 后须在两周内缴纳留位费"
+      ],
+      "tags": [
+        "fintech",
+        "quant_finance",
+        "machine_learning",
+        "coursework_master",
+        "ntu"
+      ]
+    },
+    {
+      "id": "ntu-msc-analytics-admissions-2027",
+      "record_type": "official_requirement",
+      "universities": [
+        "NTU"
+      ],
+      "primary_university": "NTU",
+      "region": "Singapore",
+      "degree_level": "graduate",
+      "programme_type": "coursework_master",
+      "application_route": "taught_postgraduate",
+      "program": "MSc in Analytics",
+      "cycle": "2027",
+      "requirement_status": "cycle_specific",
+      "outcome": null,
+      "scholarship": "SPMS MSc Studentship (all applicants auto-considered)",
+      "evidence_tier": "A",
+      "quality_score": 95,
+      "featured": false,
+      "document_types": [
+        "cv",
+        "academic_transcript"
+      ],
+      "source": {
+        "title": "MSc in Analytics",
+        "url": "https://www.ntu.edu.sg/spms/about-us/mathematics/grad/msc-in-analytics",
+        "platform": "NTU School of Physical and Mathematical Sciences (SPMS)",
+        "source_type": "official_admissions_page",
+        "published_at": null
+      },
+      "copyright": {
+        "full_text_in_repo": false,
+        "policy": "link_and_original_analysis_only",
+        "license": "source retains copyright"
+      },
+      "summary_zh": "NTU 数据分析硕士由数理学院（SPMS）数学系开设，1 年全日制（30 AU、3 学期，2027/28 学费 S$59,950），明确偏好数学、统计、工程、计算机等量化本科。GRE/GMAT 与工作经验均为可选，2027 入学申请开放至 2027-03-31。",
+      "strengths": [
+        "数学系主导，对工科和量化背景非常友好，语言门槛（IELTS >= 6.0）比 CCDS 更温和",
+        "截止时间宽裕至 2027 年 3 月底，适合作为数据分析与建模方向的稳妥配置"
+      ],
+      "limitations": [
+        "一年三学期节奏紧凑，录取后须在两周内确认并缴押金"
+      ],
+      "tags": [
+        "data_analytics",
+        "mathematics",
+        "statistics",
+        "coursework_master",
+        "ntu"
+      ]
+    },
+    {
+      "id": "nus-msba-350word-or-video-essay-2027",
+      "record_type": "official_requirement",
+      "universities": [
+        "NUS"
+      ],
+      "primary_university": "NUS",
+      "region": "Singapore",
+      "degree_level": "graduate",
+      "programme_type": "coursework_master",
+      "application_route": "taught_postgraduate",
+      "program": "MSc in Business Analytics (MSBA)",
+      "cycle": "2027",
+      "requirement_status": "cycle_specific",
+      "outcome": null,
+      "scholarship": "NUS BAC Scholarships (deadline 2026-12-15; separate 350-word essay)",
+      "evidence_tier": "A",
+      "quality_score": 97,
+      "featured": true,
+      "document_types": [
+        "short_essay_or_video",
+        "cv",
+        "optional_personal_statement"
+      ],
+      "source": {
+        "title": "Application Guide, NUS MSc in Business Analytics, AY2027/28",
+        "url": "https://msba.nus.edu.sg/wp-content/uploads/2026/09/Application-Guide-for-MSBA-AY2027_14-Sep.pdf",
+        "platform": "NUS Business Analytics Centre",
+        "source_type": "official_application_guide",
+        "published_at": "2026-09-14"
+      },
+      "copyright": {
+        "full_text_in_repo": false,
+        "policy": "link_and_original_analysis_only",
+        "license": "source retains copyright"
+      },
+      "summary_zh": "NUS 商业分析硕士 2027/28 官方申请指南规定截止日期为 2027-01-31（接受线上版 GRE/GMAT）。除 CV 与资金证明外，强制要求在补充问题区提交不超过 350 词的英文短文或 3 分钟视频（官方明确高度偏好视频，链接附在 CV 中），回答目标行业的 AI 与商业分析趋势观点。",
+      "strengths": [
+        "文书题型高度明确：350 词短文或 3 分钟视频二选一（亦可两者都交），直接考察行业洞察与表达清晰度",
+        "接受线上版 GRE/GMAT，备考与送分安排更灵活"
+      ],
+      "limitations": [
+        "350 词/3 分钟篇幅极短，切忌泛谈空话，应直接结合一个具体行业场景与建模方法切入",
+        "确认录取后 14 天内需缴纳 SGD 21,800 留位费，决策窗口紧"
+      ],
+      "tags": [
+        "business_analytics",
+        "short_essay",
+        "video_statement",
+        "coursework_master",
+        "nus"
+      ]
+    },
+    {
+      "id": "hkust-msc-ai-admissions-2027",
+      "record_type": "official_requirement",
+      "universities": [
+        "HKUST"
+      ],
+      "primary_university": "HKUST",
+      "region": "Hong Kong",
+      "degree_level": "graduate",
+      "programme_type": "coursework_master",
+      "application_route": "taught_postgraduate",
+      "program": "MSc in Artificial Intelligence",
+      "cycle": "2027",
+      "requirement_status": "cycle_specific",
+      "outcome": null,
+      "scholarship": null,
+      "evidence_tier": "A",
+      "quality_score": 94,
+      "featured": false,
+      "document_types": [
+        "personal_statement",
+        "cv",
+        "academic_transcript"
+      ],
+      "source": {
+        "title": "MSc in Artificial Intelligence",
+        "url": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-ai",
+        "platform": "HKUST School of Engineering",
+        "source_type": "official_admissions_page",
+        "published_at": null
+      },
+      "copyright": {
+        "full_text_in_repo": false,
+        "policy": "link_and_original_analysis_only",
+        "license": "source retains copyright"
+      },
+      "summary_zh": "HKUST 人工智能硕士由工学院计算机系开设（30 学分：12 核心 + 18 选修，2027/28 学费 HK$400,000），课程覆盖 AI 系统设计、部署与评估。要求计算机工程、计算机科学或相关学科本科（其他学科须至少 2 年相关工作经验）；2027/28 秋季截止 2026-12-01（R1）与 2027-03-01（R2）。",
+      "strengths": [
+        "课程兼顾 AI 核心理论与工程落地实践，3 月 1 日第二轮仍在开放",
+        "相关工科申请时应在 CV 和 PS 中集中突出算法、编程与 AI 项目深度"
+      ],
+      "limitations": [
+        "学费偏高（HK$400,000），且非 CS/CE 相关专业按字面门槛需 2 年相关工作经验"
+      ],
+      "tags": [
+        "artificial_intelligence",
+        "computer_science",
+        "coursework_master",
+        "hkust"
       ]
     }
   ]
